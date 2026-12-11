@@ -1,0 +1,3413 @@
+{
+  "meta": {
+    "mo_ta": "Thuốc BVTV được đăng ký đúng cây và đúng dịch hại. Danh mục không quy định liều lượng.",
+    "nguon": [
+      "Thông tư 75/2025/TT-BNNMT (hiệu lực 10/02/2026), Phụ lục I",
+      "Thông tư 28/2026/TT-BNNMT (hiệu lực 15/08/2026), phụ lục"
+    ]
+  },
+  "benh": {
+    "Pepper,_bell___Bacterial_spot": {
+      "ten": "Ớt chuông - Đốm lá vi khuẩn",
+      "vai_tro": "tri_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Uprise SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Rhodovulum sulfidophilum HNI-1",
+          "dang_ky_cho": [
+            "đốm lá vi khuẩn/ớt"
+          ],
+          "nguyen_van": "sương mai/cà chua, đốm lá vi khuẩn/ớt, đốm nâu/thanh long",
+          "don_vi_dang_ky": "Công ty CP ACE Biochem Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 252 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Limousine 3WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zhongshengmycin (min 95%)",
+          "dang_ky_cho": [
+            "đốm lá vi khuẩn/ớt"
+          ],
+          "nguyen_van": "đốm lá vi khuẩn/ớt; bạc lá/lúa; héo xanh/hoa cúc",
+          "don_vi_dang_ky": "Công ty TNHH Master AG",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        }
+      ]
+    },
+    "Potato___Early_blight": {
+      "ten": "Khoai tây - Cháy lá sớm",
+      "vai_tro": "tri_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Trobin top 325SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 200g/l + Difenoconazole 125g/l",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "đạo ôn, khô vằn, lem lép hạt/ lúa; đốm nâu, lở cổ rễ/ lạc; đốm lá/ đậu tương; rỉ sắt, thán thư/ cà phê; thối gốc/ lạc; đốm vòng/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Phú Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 151 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Padnia 60WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 30% + Flutolanil 30%",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "đốm vòng/khoai tây; đốm nâu/thanh long",
+          "don_vi_dang_ky": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 155 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Eminent excell 180SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 100 g/l + Tetraconazole 80 g/l",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "rỉ sắt/hoa cúc; phấn trắng/hoa hồng; thán thư/hồ tiêu; đốm vòng/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Kỹ thuật sinh học Mekong",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 159 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Revus Opti® 440SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil 400g/l + Mandipropamid (min 93%) 40g/l",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ cà chua, mốc sương/ dưa chuột, nứt dây/ dưa hấu, thán thư/ xoài, đốm vòng, mốc sương/khoai tây, thán thư, thối rễ/hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 170 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cypico 50WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyprodinil 25% + Picoxystrobin 25%",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "đốm vòng/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Hóa sinh Á Châu",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 181 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Luna Experience 400SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluopyram 200g/l + Tebuconazole 200g/l",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "lem lép hạt/ lúa; đốm vòng/ khoai tây",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 200 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Luna Sensation 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluopyram 250g/l + Trifloxystrobin 250g/l",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "đốm vòng/ khoai tây",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 200 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Priaxor 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluxapyroxad 167g/l + Pyraclostrobin 333g/l",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "thán thư/ cà phê, hồ tiêu; khô vằn/ ngô; đốm vòng/ khoai tây",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 202 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Antracol 70WP, 70WG",
+          "dang_thuoc_ap_dung": "70WP",
+          "hoat_chat": "Propineb (min 80%)",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "70WP: đốm lá/ bắp cải, đậu tương, lạc, hồ tiêu; mốc xám/ thuốc lá; thối cổ rễ/ hành; thán thư/ xoài, cà phê, điều, chè, thanh long, chôm chôm; sương mai/ nho, dưa chuột, vải, hành; cháy sớm/ cà chua; đốm vòng/ khoai tây; khô vằn, đạo ôn, lem lép hạt/ lúa; đốm quả/ cam; đốm lá, rỉ sắt, khô vằn/ ngô; mốc xám/ rau cải; đốm mắt cua/ mồng tơi; đốm đen, thán thư/ bưởi 70WG: thán thư/ xoài, sương mai/ nho",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 247 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "ARC-carder 75WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Propineb 70% + Triadimefon 5%",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "lem lép hạt/lúa, rỉ sắt/cà phê, đốm vòng/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM và SX Ngọc Yến",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 248 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Nativo 750WG, 300SC",
+          "dang_thuoc_ap_dung": "750WG",
+          "hoat_chat": "Tebuconazole 500g/kg (200g/l) + Trifloxystrobin 250g/kg (100g/l)",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "750WG: lem lép hạt, khô vằn, đạo ôn/ lúa; rỉ sắt/ cà phê, lạc, đậu tương; thán thư/ hoa hồng, điều, cà phê; đốm lá/ hoa cúc, hồ tiêu; phấn trắng/ hoa hồng; thán thư, bệnh sọc đen/ ca cao; đốm vòng/ khoai tây; khô vằn, đốm lá/ ngô 300SC: đốm lá, rỉ sắt/ ngô",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 257 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Lorito 200SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Difenoconazole 125g/l + Pydiflumetofen 75g/l",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "đốm vòng/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 12 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Navi-fluzi 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluazinam (min 96%)",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "đốm vòng/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Khử trùng Nam Việt",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 13 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sickking 32SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyraclostrobin 8% + Tebuconazole 24%",
+          "dang_ky_cho": [
+            "đốm vòng/khoai tây"
+          ],
+          "nguyen_van": "đốm vòng/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Công nghệ Israel Việt Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 16 của phụ lục"
+        }
+      ]
+    },
+    "Potato___Late_blight": {
+      "ten": "Khoai tây - Mốc sương",
+      "vai_tro": "tri_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Amistar® 250 SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin (min 93%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "đốm vòng/ cà chua; mốc sương, lở cổ rễ/khoai tây; thối quả/ca cao; sương mai, thán thư/ dưa hấu; sương mai/ cà chua; đốm nâu/ thanh long; thán thư/cam, xoài, vải, ớt, sầu riêng; đốm lá sigatoka/chuối",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 147 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mission 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin (min 93%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "phấn trắng/ hoa hồng; mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Western Agrochemicals",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 148 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Angold 325SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 200g/l + Difenoconazole 125g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH DVNN Lộc Trời",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 150 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ara-super 350SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 200 g/l + Difenoconazole 150g/l",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "lem lép hạt, đạo ôn, khô vằn/lúa; rỉ sắt/cà phê; đốm lá/đậu tương; chết nhanh/hồ tiêu; sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP SX - TM - DV Ngọc Tùng",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 151 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Amitop 450SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 250g/l + Difenoconazole 200g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Grevo",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 152 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "A zol 450SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 250g/l + Difenoconazole 200g/l",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "đạo ôn/ lúa, sương mai/ khoai tây, thán thư/ cà phê",
+          "don_vi_dang_ky": "Công ty TNHH Kiên Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 153 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dirobin 30WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 200 g/kg (20%) + Dimethomorph 100g/kg (10%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Quốc tế Việt Đức",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 154 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Trobinsuper 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 200 g/l + Kasugamycin 50 g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "chết nhanh/hồ tiêu; thán thư/ cà phê; đạo ôn, lem lép hạt/lúa; mốc sương/khoai tây; rỉ sắt, héo xanh vi khuẩn/hoa cúc",
+          "don_vi_dang_ky": "Công ty TNHH Phú Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 157 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Hida 15WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Benthiavalicarb-isopropyl (min 91%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ dưa chuột, sương mai/ khoai tây, giả sương mai/dưa hấu",
+          "don_vi_dang_ky": "Sumitomo Corporation Vietnam LLC.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 161 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "TT-Tafin 75WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Bismerthiazol 15% + Copper hydroxide 60%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "bạc lá/lúa; sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Tân Thành",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 162 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Astra Boss 38WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Boscalid 25.2% (252 g/l) + Pyraclostrobin 12.8% (128g/l)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Kỹ thuật Công nghệ Klever",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 165 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cornil 75WP, 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Quốc tế Hòa Bình",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Daconil 75WP, 500SC",
+          "dang_thuoc_ap_dung": "75WP",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây",
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "7 5 W P : phấn trắng/ hoa hồng, dưa chuột; đốm lá/ hành, chè; bệnh đổ ngã cây con/ bắp cải, thuốc lá; đạo ôn, khô vằn/ lúa; thán thư/ vải, ớt, xoài, chanh leo, thanh long; sẹo, Melanos/ cam; mốc sương/ khoai tây; giả sương mai/dưa hấu; phấn trắng, mốc sương/ cà chua; sương mai/khoai tây 500SC: đốm lá/lạc; thán thư/xoài, chè, dưa hấu, nhãn, chanh leo; mốc sương/cà chua; giả sương mai/ dưa chuột; đạo ôn, khô vằn, lem lép hạt/ lúa; phấn trắng/ nho, vải; sẹo, Melanos/cam; mốc sương/ khoai tây; sương mai/ súp lơ, mướp; sương mai, thán thư, rỉ sắt/đậu côve; đốm lá/ cà tím; đốm mắt cua, thối cổ rễ/ mồng tơi; đốm mắt cua, phấn trắng/ ớt; lở cổ rễ/ su hào; sương mai, lở cổ rễ, mốc xám/ rau cải; rỉ sắt, sương mai, thán thư/đậu đũa; rỉ trắng/rau muống",
+          "don_vi_dang_ky": "Công ty CP Việt Thắng Group",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Daconil 75WP, 500SC",
+          "dang_thuoc_ap_dung": "500SC",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "7 5 W P : phấn trắng/ hoa hồng, dưa chuột; đốm lá/ hành, chè; bệnh đổ ngã cây con/ bắp cải, thuốc lá; đạo ôn, khô vằn/ lúa; thán thư/ vải, ớt, xoài, chanh leo, thanh long; sẹo, Melanos/ cam; mốc sương/ khoai tây; giả sương mai/dưa hấu; phấn trắng, mốc sương/ cà chua; sương mai/khoai tây 500SC: đốm lá/lạc; thán thư/xoài, chè, dưa hấu, nhãn, chanh leo; mốc sương/cà chua; giả sương mai/ dưa chuột; đạo ôn, khô vằn, lem lép hạt/ lúa; phấn trắng/ nho, vải; sẹo, Melanos/cam; mốc sương/ khoai tây; sương mai/ súp lơ, mướp; sương mai, thán thư, rỉ sắt/đậu côve; đốm lá/ cà tím; đốm mắt cua, thối cổ rễ/ mồng tơi; đốm mắt cua, phấn trắng/ ớt; lở cổ rễ/ su hào; sương mai, lở cổ rễ, mốc xám/ rau cải; rỉ sắt, sương mai, thán thư/đậu đũa; rỉ trắng/rau muống",
+          "don_vi_dang_ky": "Công ty CP Việt Thắng Group",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dobins 650WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil 600g/kg + Metalaxyl 50g/kg",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "rỉ sắt/ đậu tương, thán thư/ hồ tiêu, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Nông dược Việt Thành",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 170 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Revus Opti® 440SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil 400g/l + Mandipropamid (min 93%) 40g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ cà chua, mốc sương/ dưa chuột, nứt dây/ dưa hấu, thán thư/ xoài, đốm vòng, mốc sương/khoai tây, thán thư, thối rễ/hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 170 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Killvirus 20WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper acetate 5% + Moroxydine hydrochloride 15%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "Mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Deutschland Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 172 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "ML-Acemocab 51SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper acetate 23% + Propamocarb 28%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Hoá chất Nông dược Minh Linh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 172 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Chapaon 770WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Hydroxide (min Cu 57.3%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Côngty TNHH TM Bình Phương",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 172 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Copperion 77WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Hydroxide (min Cu 57.3%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP VT NN Việt Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 172 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Kocide 46.1 WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Hydroxide (min Cu 57.3%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "thán thư/ điều; bạc lá/ lúa; sương mai/khoai tây; chết nhanh, thán thư/ hồ tiêu; thán thư, thối rễ/cà phê",
+          "don_vi_dang_ky": "Sumitomo Corporation Vietnam LLC.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 172 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Funguran-OH 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Hydroxide (min Cu 57.3%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "bạc lá/ lúa; rỉ sắt/cà phê; sương mai/khoai tây; thán thư/hồ tiêu",
+          "don_vi_dang_ky": "Agspec Asia Pte Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 172 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cipi 521WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Hydroxide 461g/kg + Cymoxanil 60g/kg",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 173 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Copercide 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride (min Cu 55%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP SAM",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 173 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Đồng Cloruloxi 30 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride (min Cu 55%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Việt Thắng",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 173 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Romio 300WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride (min Cu 55%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Thuốc BVTV Việt Trung",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 173 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Vidoc 30 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride (min Cu 55%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Thuốc sát trùng Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 173 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dosay 45 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride 29% + Cymoxanil 4% + Zineb 12%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây; vàng rụng lá/cao su",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 173 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cupenix 80 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride 43% + Mancozeb 37%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Thuốc sát trùng Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 174 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Coup 55WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride 47% + Metalaxyl 8%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "chết nhanh/hồ tiêu; sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Khử trùng Nam Việt",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 174 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Viroxyl 58 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride 50% + Metalaxyl 8%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây, chết vàng cây con/ lạc, chết chậm/hồ tiêu",
+          "don_vi_dang_ky": "Công ty CP Thuốc sát trùng Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 174 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Copforce Blue 51WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper Oxychloride 17% + Zineb 34%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "rỉ sắt/ cà phê, mốc sương/khoai tây, thán thư/ hồ tiêu, đốm đen/ hoa hồng,",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 175 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Moltovin 380SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper sulfate (Tribasic) 345 g/l + Cymoxanil 35 g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "bạc lá/ lúa; mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Nufarm Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 175 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Stifano 5.5SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cucuminoid 5% + Gingerol 0.5%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "thối nhũn, sương mai/ rau họ thập tự; bạc lá, đốm sọc vi khuẩn/ lúa; thối gốc, chết cây con/ lạc, đậu đũa; héo xanh, mốc sương, héo vàng, xoăn lá/ cà chua, khoai tây; héo xanh, giả sương mai/ dưa chuột, bầu bí; đốm lá, thối gốc, bệnh còng/ hành; chảy gôm, thối nâu quả/ cam, quýt; khô hoa rụng quả/ vải; phồng lá, chấm xám/ chè; đốm đen, sương mai/ hoa hồng",
+          "don_vi_dang_ky": "Công ty TNHH Sản phẩm Công nghệ cao",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 176 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Eddy 72WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cuprous Oxide 60% + Dimethomorph 12%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "chết nhanh/hồ tiêu; thối quả/ ca cao; mốc sương/ khoai tây; vàng lá thối rễ/ cà phê, chết ẻo/ đậu xanh",
+          "don_vi_dang_ky": "Công ty CP Hợp Trí Summit",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 176 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mecup 66WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cuprous oxide 60% + Metalaxyl-M 6%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây; phấn trắng/hoa hồng",
+          "don_vi_dang_ky": "Công ty TNHH Agricare Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 176 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Showbiz 16SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid (min 93.5%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP BMC Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Valent 20SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid (min 93.5%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Môi trường Quốc tế Rainbow",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sunmofamid 40WP, 24SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 10% (8%) + Cymoxanil 30% (16%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Agricare Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Pilarzox 255SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 85 g/l + Cymoxanil 170 g/l",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây",
+          "don_vi_dang_ky": "Pilarquim (Shanghai) Co., Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cyamet 30SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 5% + Dimethomorph 25%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Agri Green",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cyazo Cap 40SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 10% + Dimethomorph 30%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Hóa sinh Mũ Xanh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Nacybin 30SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 10% + Pyraclostrobin 20%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây; giả sương mai/dưa hấu",
+          "don_vi_dang_ky": "Nanjing Agrochemical Co. Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 178 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "TT-Taget 50WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 25% + Famoxadone 25%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "đạo ôn/ lúa, sương mai/ khoai tây, chết nhanh/ hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH TM Tân Thành",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 178 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Fushi 52.5WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 30% (300g/kg) + Famoxadone 22.5% (225g/kg)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "đốm đen/hoa hồng; mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP BVTV I TW",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 179 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "RBC-Famonil 52.5WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 30% (300g/kg) + Famoxadone 22.5% (225g/kg)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Môi trường Quốc tế Rainbow",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 179 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cajet-M10 72WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% (80g/kg) + Mancozeb 64% (640g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "chết dây/ hồ tiêu; sương mai/ khoai tây; đốm lá/lạc, rỉ sắt/ đậu tương",
+          "don_vi_dang_ky": "Công ty CP TST Cần Thơ",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 179 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Carozate 72WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% (80g/kg) + Mancozeb 64% (640g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "chết nhanh, chết chậm/hồ tiêu; rỉ sắt/cà phê; sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Sản phẩm Công nghệ cao",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 179 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Curzate®-M8 72WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% (80g/kg) + Mancozeb 64% (640g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "chết héo dây/ hồ tiêu, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Corteva Agriscience Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 179 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cycozeb 720WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% (80g/kg) + Mancozeb 64% (640g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP BVTV Asata Hoa Kỳ",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 179 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Navi-M8 72WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% (80g/kg) + Mancozeb 64% (640g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Khử trùng Nam Việt",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 180 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Victozat 72WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% (80g/kg) + Mancozeb 64% (640g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "phấn trắng/ hoa hồng, rỉ sắt/ cà phê, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Long Hiệp",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 180 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Kin-kin Bul 68WG, 72WP",
+          "dang_thuoc_ap_dung": "72WP",
+          "hoat_chat": "Cymoxanil 8% (8%) + Mancozeb 60% (64%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "72WP: vàng rụng lá/cao su, sương mai/ khoai tây 68WG: chết cây con/thuốc lá; sương mai/khoai tây; loét sọc mặt cạo/cao su",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 180 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Kin-kin Bul 68WG, 72WP",
+          "dang_thuoc_ap_dung": "68WG",
+          "hoat_chat": "Cymoxanil 8% (8%) + Mancozeb 60% (64%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "72WP: vàng rụng lá/cao su, sương mai/ khoai tây 68WG: chết cây con/thuốc lá; sương mai/khoai tây; loét sọc mặt cạo/cao su",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 180 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ambora Duo 450SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 50g/l + Propamocarb.HCl 400g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 180 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Rudy 78WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% + Propineb 70%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây, thán thư/ điều",
+          "don_vi_dang_ky": "Công ty CP Cửu Long",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 180 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mydinil 550WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyprodinil 500 g/kg + Myclobutanil 50 g/kg",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "đốm lá/ đậu tương, đốm đen/ hoa hồng, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 181 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Score® 250EC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Difenoconazole (min 94%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây; phấn trắng/ cây sanh, thuốc lá; thán thư/ điều; muội đen, đốm nâu/ thuốc lá",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 183 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Teacher 400SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Difenoconazole 150 g/l + Picoxystrobin 250 g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "lem lép hạt, đạo ôn/ lúa; mốc sương/khoai tây; thán thư/cà phê",
+          "don_vi_dang_ky": "Công ty TNHH Phú Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 184 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dimethor 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH US Agro",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 190 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Insuran 50WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ cà chua, giả sương mai/dưa chuột; sọc lá/ngô (xử lý hạt giống); sọc lá/ngô (phun); phấn trắng/ nho; chết nhanh/ hồ tiêu; sương mai /vải, loét sọc mặt cạo/ cao su; xì mủ/ sầu riêng, bưởi, ca cao; sương mai/ dưa hấu; thối quả/ ca cao, sầu riêng, dâu tây; sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn Lộc Trời",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 190 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ecodrive 40SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 25% + Fluopimomide 15%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Hóa nông Á Châu Hà Nội",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 191 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Diman bul 70WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 10% (100g/kg) + Mancozeb 60% (600g/kg)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "chết nhanh/hồ tiêu, loét sọc mặt cạo/cao su, mốc sương/khoai tây, sương mai/dưa hấu, xì mủ/sầu riêng",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 192 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Thanny 40SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 35% + Metalaxyl-M 5%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Kỹ thuật NN I.FI",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 192 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Arissa 46SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 23% + Oxine-copper 23%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Grevo",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 192 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ximor Extra 18.7WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 12% + Pyraclostrobin 6.7%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH One Bee Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 192 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "DP-Trust 19WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 12.3% + Pyraclostrobin 6.7%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây; rỉ sắt/cà phê",
+          "don_vi_dang_ky": "Trustchem Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 192 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "MDBintop 45SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 30% + Pyraclostrobin 15%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "giả sương mai/dưa chuột; mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Mạnh Đan",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 192 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Nakano 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dithianon (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "đốm lá/ lạc; sương mai/ khoai tây; rỉ sắt/cà phê",
+          "don_vi_dang_ky": "Công ty CP BMC Vĩnh Phúc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 193 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Famozol 700WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Famoxadone 450g/kg + Hexaconazole 250g/kg",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây, thán thư/ hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 195 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zorvec Encantia® 330SE",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Famoxadone 300 g/l + Oxathiapiprolin 30 g/l",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ cà chua, khoai tây, dưa chuột; chết nhanh/hồ tiêu; xì mủ/sầu riêng",
+          "don_vi_dang_ky": "Công ty TNHH Corteva Agriscience Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 195 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Porsche 50SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluazinam (min 96%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH MTV BVTV Long An",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 199 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "X-track 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluazinam (min 96%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH BVTV Thảo Điền",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 199 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Furama 480SC, 680WP",
+          "dang_thuoc_ap_dung": "480SC",
+          "hoat_chat": "Fluazinam 400 g/l (500g/kg) + Metalaxyl-M 80 g/l (180g/kg)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "480SC: đốm lá/ ngô, mốc sương/ khoai tây, lem lép hạt/lúa; loét sọc mặt cạo/ cao su 680WP: đốm lá/ ngô, héo rũ gốc mốc trắng/ lạc; chết nhanh, chết chậm/ hồ tiêu; mốc sương/ khoai tây; đốm vòng/ khoai môn; loét sọc miệng cạo/ cao su; lem lép hạt/ lúa",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 199 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Furama 480SC, 680WP",
+          "dang_thuoc_ap_dung": "680WP",
+          "hoat_chat": "Fluazinam 400 g/l (500g/kg) + Metalaxyl-M 80 g/l (180g/kg)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "480SC: đốm lá/ ngô, mốc sương/ khoai tây, lem lép hạt/lúa; loét sọc mặt cạo/ cao su 680WP: đốm lá/ ngô, héo rũ gốc mốc trắng/ lạc; chết nhanh, chết chậm/ hồ tiêu; mốc sương/ khoai tây; đốm vòng/ khoai môn; loét sọc miệng cạo/ cao su; lem lép hạt/ lúa",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 199 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Fulldown 30SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Flumorph (min 96%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP BMC Vĩnh Phúc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 199 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Fudan 80WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Folpet (min 90%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 202 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Aliette 80 WP, 800 WG",
+          "dang_thuoc_ap_dung": "800WG",
+          "hoat_chat": "Fosetyl-aluminium (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "8 0 W P : sương mai/ hồ tiêu 800WG: lở cổ rễ, chết nhanh/ hồ tiêu; sương mai/ dưa hấu, cà chua, khoai tây, dưa chuột, bắp cải, vải, cải bẹ xanh, hành, hoa hồng; thối quả, xì mủ/ sầu riêng, ca cao; bạc lá/lúa; thối gốc chảy nhựa/ bưởi, cam, quýt; mốc sương/nho",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 202 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Alimet 80WP, 80WG, 90SP",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Fosetyl-aluminium (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "8 0 W P : sương mai/ điều, khoai tây, xoài; chết nhanh/ hồ tiêu; xì mủ/ sầu riêng, cam; mốc sương/ nho, dưa hấu; thối nõn/ dứa; chết cây con/ thuốc lá 80WG: mốc sương/ nho, xì mủ/sầu riêng, thối nõn/dứa, chết cây con/thuốc lá, chết nhanh/ hồ tiêu, chết cây con/dưa hấu 90SP: mốc sương/ nho, dưa hấu; chết nhanh/ hồ tiêu; xì mủ/ sầu riêng; đốm lá/ thuốc lá",
+          "don_vi_dang_ky": "Công ty CP Kiên Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 202 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "ANLIEN-annong 400SC, 800WP, 800WG",
+          "dang_thuoc_ap_dung": "800WP",
+          "hoat_chat": "Fosetyl-aluminium (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "400SC, 800WG: chết nhanh/ hồ tiêu 800WP: thối thân/ hồ tiêu, sương mai/ khoai tây, thối nõn/dứa",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 203 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Asus 36SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Kasugamycin 3% + Oxine copper 33%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "đốm nâu/lạc; mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Kona Crop Science",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 223 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Kasuno 43.5WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Kasugamycin 3.5% (35g/kg) + Oxine copper 40% (400g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "cháy bìa lá/gừng, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty CP Hợp Trí Summit",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 223 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ketiram 60WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Kresoxim-methyl 10% + Metiram 50%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Golden Bells Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 226 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Trido 450WP, 450WG",
+          "dang_thuoc_ap_dung": "450WG",
+          "hoat_chat": "Kresoxim-methyl 300 g/kg + Tebuconazole 150 g/kg",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "450WP: thán thư/ cà phê 450WG: mốc sương/khoai tây; phấn trắng/hoa hồng; rỉ sắt/hoa cúc",
+          "don_vi_dang_ky": "Công ty CP BVTV ATC",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 226 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Annong Manco 80WP, 300SC",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "8 0 WP: sương mai/ khoai tây, cà chua; thán thư/hoa hồng, xoài; phấn trắng/ nho; lem lép hạt/ lúa 300SC: lem lép hạt/ lúa; rỉ sắt/ cà phê; sương mai/ cà chua, phấn trắng/ nho",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 226 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cadilac 75WG, 80 WP",
+          "dang_thuoc_ap_dung": "75WG",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "75WG: đốm đen/hoa hồng, rỉ sắt/cà phê, thán thư/vải, mốc sương/ khoai tây 80WP: mốc sương/khoai tây, rỉ sắt/cà phê, giả sương mai/dưa hấu; lem lép hạt/ lúa, đốm lá/ hoa cây cảnh",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cadilac 75WG, 80 WP",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "75WG: đốm đen/hoa hồng, rỉ sắt/cà phê, thán thư/vải, mốc sương/ khoai tây 80WP: mốc sương/khoai tây, rỉ sắt/cà phê, giả sương mai/dưa hấu; lem lép hạt/ lúa, đốm lá/ hoa cây cảnh",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Caliber 750WG, 800WP",
+          "dang_thuoc_ap_dung": "750WG",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "750WG: rỉ sắt/ cà phê, sương mai/khoai tây, đốm đen/ hoa hồng 800WP: đốm đen/hoa hồng, rỉ sắt/cà phê, thán thư/ xoài",
+          "don_vi_dang_ky": "Công ty TNHH Thuốc BVTV MeKong",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dithane® M-45 80WP, 600OS",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "80WP: mốc sương/ cà chua, khoai tây; lem lép hạt, đạo ôn/lúa; mốc sương/nho, vải; thán thư/cà phê, xoài, điều; rỉ sắt cà phê. 600OS: nấm hồng, thán thư/cao su; thán thư/điều, xoài, cà phê; rỉ sắt/ cà phê; lem lép hạt/lúa",
+          "don_vi_dang_ky": "Công ty TNHH Arysta LifeScience Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dizeb-M 45 80 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "đ ố m lá/ lạc, ngô; đạo ôn, khô vằn/ lúa; rỉ sắt/ cà phê, đậu tương; đốm nâu/ thuốc lá; sương mai/ khoai tây",
+          "don_vi_dang_ky": "Bailing Agrochemical Co., Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dofazeb 800WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây, rỉ sắt/cà phê, thối quả/sầu riêng",
+          "don_vi_dang_ky": "Công ty TNHH BVTV Đồng Phát",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Fovathane 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây, đốm lá/ lạc; vàng rụng lá, nấm hồng/ cao su; đạo ôn/ lúa; rỉ sắt/ cà phê",
+          "don_vi_dang_ky": "Công ty TNHH Việt Thắng",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Vimancoz 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "đốm lá/ rau cải, thối gốc, chảy mủ/ sầu riêng; sương mai/ khoai tây; chết cây con/ lạc, chết chậm/hồ tiêu, thán thư/xoài",
+          "don_vi_dang_ky": "Công ty CP Thuốc sát trùng Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 229 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Rinhmyn 680WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb 640g/kg + Metalaxyl 40g/kg",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây, rỉ sắt/ cà phê, thán thư/ hồ tiêu, điều",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 229 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Vimonyl 72 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb 64% + Metalaxyl 8%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "loét sọc mặt cạo/ cao su, chết nhanh/ hồ tiêu, sương mai/khoai tây, chết ẻo/lạc, thán thư/ điều",
+          "don_vi_dang_ky": "Công ty CP Thuốc sát trùng Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 230 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Metman bul 68WG, 72WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb 60% (64%) + Metalaxyl 8% (8%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "loét sọc mặt cạo/cao su, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 230 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Copezin 680WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb 64% (640g/kg) + Metalaxyl-M 4% (40g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "rỉ sắt/cà phê, loét sọc mặt cạo/ cao su, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Tân Thành",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 231 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mekomil gold 680WG, 680WP",
+          "dang_thuoc_ap_dung": "680WG",
+          "hoat_chat": "Mancozeb 64% (640g/kg) + Metalaxyl-M 4% (40g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "680WG: rỉ sắt/ cà phê, thán thư/điều, sương mai/ khoai tây 680WP: đạo ôn/ lúa, thán thư/điều, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Thuốc BVTV MeKong",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 231 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mekomil gold 680WG, 680WP",
+          "dang_thuoc_ap_dung": "680WP",
+          "hoat_chat": "Mancozeb 64% (640g/kg) + Metalaxyl-M 4% (40g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "680WG: rỉ sắt/ cà phê, thán thư/điều, sương mai/ khoai tây 680WP: đạo ôn/ lúa, thán thư/điều, sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Thuốc BVTV MeKong",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 231 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Acodyl 25EC, 35WP",
+          "dang_thuoc_ap_dung": "25EC",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "2 5 EC: sương mai/khoai tây, thối rễ/hồ tiêu, loét sọc mặt cạo/ cao su 35WP: thối rễ/ hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH - TM Thái Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Alfamil 350WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "chết nhanh/ hồ tiêu; mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Alfa (Sài gòn)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Binhtaxyl 25 EC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây; đốm lá/ lạc",
+          "don_vi_dang_ky": "Bailing Agrochemical Co., Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mataxyl 500WG, 500WP",
+          "dang_thuoc_ap_dung": "500WG",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "5 0 0 W G: chết nhanh/ hồ tiêu, loét sọc mặt cạo/ cao su; sương mai/ khoai tây 500WP: chết nhanh/ hồ tiêu; sương mai/ khoai tây; chết ẻo/ lạc; loét sọc mặt cạo, vàng rụng lá/cao su; thối quả, thối thân/ca cao; vàng lá/sắn; phấn trắng/ đậu tương",
+          "don_vi_dang_ky": "Map Pacific Pte Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mataxyl 500WG, 500WP",
+          "dang_thuoc_ap_dung": "500WP",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "5 0 0 W G: chết nhanh/ hồ tiêu, loét sọc mặt cạo/ cao su; sương mai/ khoai tây 500WP: chết nhanh/ hồ tiêu; sương mai/ khoai tây; chết ẻo/ lạc; loét sọc mặt cạo, vàng rụng lá/cao su; thối quả, thối thân/ca cao; vàng lá/sắn; phấn trắng/ đậu tương",
+          "don_vi_dang_ky": "Map Pacific Pte Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Tatsu 25WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ hoa hồng, khoai tây",
+          "don_vi_dang_ky": "Công ty CP BMC Vĩnh Phúc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Vilaxyl 35 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây, chết nhanh/ hồ tiêu, héo rũ trắng gốc/lạc",
+          "don_vi_dang_ky": "Công ty CP Thuốc sát trùng Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cabrio Top 600WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metiram 55% (550g/kg) + Pyraclostrobin 5% (50g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ cà chua, sương mai/ dưa hấu; bệnh sẹo/ cam; giả sương mai/ dưa chuột, sương mai/khoai tây, rỉ sắt/đậu tương; thán thư/ớt, hồ tiêu, xoài, sầu riêng; đốm nâu/thanh long",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 233 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Carlos 60WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metiram 55% (550g/kg) + Pyraclostrobin 5% (50g/kg)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "phấn trắng/ hoa hồng, sương mai/ khoai tây, sẹo/ cam",
+          "don_vi_dang_ky": "Công ty TNHH Thuốc BVTV MeKong",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 233 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Wonderful 600WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Myclobutanil 100g/kg + Thifluzamide 500g/kg",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 235 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Couple 29WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Ningnanmycin 4% + Triflumizole 25%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Đầu tư phát triển Apollo Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 237 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Phytofos 600SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Phosphorous acid",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "nứt thân xì mủ/sầu riêng, sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Vĩnh Thạnh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 242 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Awesome 10WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Polyoxin B 4% + Pyraclostrobin 6%",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Công nghệ cao Kyoto Japan",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 242 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Doremon 70WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Propineb (min 80%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây; lem lép hạt/ lúa; thán thư/ xoài",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 247 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Coranto 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyraclostrobin (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH SX và TM Tinh Hóa",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 250 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Kanto 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyraclostrobin (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Đầu tư và Phát triển Ngọc Lâm",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 250 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mastery 25SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyraclostrobin (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/ khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Agro Việt",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 250 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Tanaka 265SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyraclostrobin (min 95%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Hoá sinh Vinchem",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 251 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Linozamzar 240SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Thifluzamide (min 96%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây; khô vằn/ngô",
+          "don_vi_dang_ky": "Công ty CP Liên nông Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 258 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "TricôĐHCT-Phytoph 108 bào tử/g WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Trichoderma virens 80% (8 x 107 bào tử/g) + Trichoderma hamatum 20% (2 x 107 bào tử/g)",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "loét sọc miệng cạo/ cao su; xì mủ/ bưởi, sầu riêng, chết nhanh/ hồ tiêu; thối quả/ vải; thối quả /nhãn; đốm nâu /thanh long; sương mai/cà chua, khoai tây",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn Lộc Trời",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 261 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Biobus 1.00WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Trichoderma viride",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "thối gốc, thối hạch, lở cổ rễ/ bắp cải; héo vàng, lở cổ rễ, mốc sương/ cà chua, khoai tây; thối nhũn, đốm lá/ hành; thán thư/ xoài; xì mủ/ sầu riêng; rỉ sắt, nấm hồng, thối gốc rễ, lở cổ rễ/ cà phê; chấm xám, thối búp/ chè; chết nhanh, thối gốc rễ/ hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Nam Bắc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 261 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zin 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zineb (min 86%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây, mốc xanh/ thuốc lá, lem lép hạt/ lúa",
+          "don_vi_dang_ky": "Công ty CP BVTV Sài Gòn",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zineb Bul 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zineb (min 86%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây, đốm vòng/ cà chua, lem lép hạt/ lúa, sẹo/ cam, phấn trắng/ nho",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Kacop 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Copper oxychloride 45% + Kasugamycin 5%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Nông nghiệp New Season",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 11 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dimexil 48SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cymoxanil 8% + Dimethomorph 40%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "chết nhanh/hồ tiêu; mốc sương/khoai tây",
+          "don_vi_dang_ky": "Shandong Runke Chemical Co., Ltd.",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 11 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Hafking 40SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Haflife Việt Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 12 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Promode 40SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Kona Crop Science",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 12 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Aphytop 480SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 240g/l + Fluazinam 240g/l",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP US Farm Việt Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 12 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Banjo Forte 400SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 200g/l + Fluazinam 200g/l",
+          "dang_ky_cho": [
+            "sương mai/khoai tây"
+          ],
+          "nguyen_van": "sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH DVTM Witip",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 12 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "HF-Phyto 40SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 30% + Fluopicolide 10%",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Haflife Việt Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 12 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Shaika 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metalaxyl (min 95%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM SX Vỹ Tâm",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 15 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Itabym 25SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyraclostrobin (min 95%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH TM Haflife Việt Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 15 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Notizamide 24SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Thifluzamide (min 96%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty TNHH Hóa sinh Nông Thịnh",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 16 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Itaboom 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Thiram (TMTD) (min 96%)",
+          "dang_ky_cho": [
+            "mốc sương/khoai tây"
+          ],
+          "nguyen_van": "mốc sương/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Itagro Việt Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 16 của phụ lục"
+        }
+      ]
+    },
+    "Tomato___Bacterial_spot": {
+      "ten": "Cà chua - Đốm lá vi khuẩn",
+      "vai_tro": "tri_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Anti-xo 200WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Bismerthiazol (Sai ku zuo) (min 90%)",
+          "dang_ky_cho": [
+            "đốm lá vi khuẩn/cà chua"
+          ],
+          "nguyen_van": "bạc lá, thối gốc vi khuẩn/lúa, loét vi khuẩn/ cam; thối đen vi khuẩn/bắp cải; đốm lá vi khuẩn/cà chua, đậu tương; héo xanh vi khuẩn/ớt; đốm đen vi khuẩn/ xoài",
+          "don_vi_dang_ky": "Công ty TNHH Phú Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 161 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Regalia 12SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Reynoutria sachalinensis",
+          "dang_ky_cho": [
+            "đốm lá vi khuẩn/cà chua"
+          ],
+          "nguyen_van": "lem lép hạt/lúa; đốm lá vi khuẩn/cà chua",
+          "don_vi_dang_ky": "Công ty CP Hợp Trí Summit",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 252 của phụ lục"
+        }
+      ]
+    },
+    "Tomato___Early_blight": {
+      "ten": "Cà chua - Cháy lá sớm",
+      "vai_tro": "tri_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Amistar® 250 SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin (min 93%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/ cà chua; mốc sương, lở cổ rễ/khoai tây; thối quả/ca cao; sương mai, thán thư/ dưa hấu; sương mai/ cà chua; đốm nâu/ thanh long; thán thư/cam, xoài, vải, ớt, sầu riêng; đốm lá sigatoka/chuối",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 147 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Anpro 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin (min 93%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/cà chua; thán thư/xoài, vải",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn Lộc Trời",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 147 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Nowa 560SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 60g/l + Chlorothalonil 500g/l",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Danken Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 148 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ortiva® 600SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 100g/l + Chlorothalonil 500g/l",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "thán thư/ xoài; thán thư, đốm vòng/ ớt; giả sương mai/ dưa chuột; nấm hồng/ cà phê; thán thư, sương mai/ dưa hấu; thán thư, rỉ sắt/ cà phê; thán thư, đốm vòng, sương mai/ cà chua; đốm lá/ cà chua; vàng rụng lá, nứt vỏ khô mủ/ cao su",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 149 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Serenade SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Bacillus amyloliquefaciens (Bacillus subtilis) QST 713",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "thối đen/bắp cải; loét/ cam; đạo ôn/lúa; sương mai/ hành; héo xanh vi khuẩn, đốm vòng/ cà chua; phấn trắng/ dưa chuột; đốm lá/chuối; loét vi khuẩn/bưởi; héo xanh vi khuẩn/khoai tây; chết rạp cây con/ớt; đốm lá/xoài; thán thư/thanh long",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 161 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Boslid 35SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Boscalid 15% + Iprodione 20%",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "phấn trắng/dưa chuột; đốm vòng/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Thuốc BVTV Bông Sen Vàng",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 164 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Arygreen 75 WP, 500SC",
+          "dang_thuoc_ap_dung": "75WP",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "75WP: đốm vòng/ cà chua; sương mai/ dưa hấu, vải thiều; đốm lá/ hành; thán thư/ xoài, điều 500SC: thán thư/ điều, xoài; đốm lá/ hành, lạc; giả sương mai/ dưa hấu; sương mai/ cà chua, vải; chết rạp cây con/ ớt, ghẻ sẹo/cam",
+          "don_vi_dang_ky": "Arysta LifeScience Vietnam Co., Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Chionil 750WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "thán thư/xoài; đốm lá/ hành; đốm vòng/ cà chua; giả sương mai/ dưa chuột; chết cây con/ ớt",
+          "don_vi_dang_ky": "Công ty CP Nông nghiệp HP",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Forwanil 50SC, 75WP",
+          "dang_thuoc_ap_dung": "75WP",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "5 0 S C : khô vằn/ lúa, rỉ sắt/ cà phê 75WP: đốm vòng/ cà chua, đốm nâu/ lạc, sương mai/ bắp cải",
+          "don_vi_dang_ky": "Forward International Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 169 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Thalonil 75 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "sương mai/ dưa hấu, đốm vòng/ cà chua",
+          "don_vi_dang_ky": "Longfat Global Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 169 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Tutor 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fludioxonil 100g/l + Pyrimethanil 400g/l",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Nufarm Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 199 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "MAP Rota 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Kresoxim-methyl (min 95%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "thán thư/ xoài, phấn trắng/nho, giả sương mai/dưa hấu, đốm vòng/cà chua, thán thư/ớt; chết nhanh/hồ tiêu; đốm đen/dâu tây; sương mai/cà chua, sẹo/cam; phấn trắng/ hoa hồng",
+          "don_vi_dang_ky": "Map Pacific Pte Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 225 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Unizeb M-45 75WG, 80 WP",
+          "dang_thuoc_ap_dung": "75WG",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "7 5WG: đốm vòng/ cà chua 80WP: thán thư/ dưa hấu, xoài, thanh long, ớt; rỉ sắt/ lạc; vàng lá/ lúa; sương mai/ cà chua.",
+          "don_vi_dang_ky": "Công ty TNHH UPL Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 229 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cevya 400SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mefentrifluconazole (min 97%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "lem lép hạt/ lúa, phấn trắng/dưa chuột, đốm vòng/cà chua",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 232 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Polyram 80WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metiram Complex (min 85%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "chạy dây/ dưa chuột; đốm vòng/ cà chua; sương mai/ vải, dưa hấu; thán thư/ hồ tiêu, xoài, sầu riêng; thối quả/ nhãn; lúa von/ lúa; ghẻ sẹo/cam; đốm nâu/thanh long",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 233 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Picobin 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Picoxystrobin (min 98.5%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đạo ôn, lem lép hạt/ lúa, đốm vòng/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Phú Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 241 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Picothaobin 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Picoxystrobin (min 98.5%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH BVTV Thảo Điền",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 241 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Antracol 70WP, 70WG",
+          "dang_thuoc_ap_dung": "70WP",
+          "hoat_chat": "Propineb (min 80%)",
+          "dang_ky_cho": [
+            "cháy sớm/cà chua"
+          ],
+          "nguyen_van": "70WP: đốm lá/ bắp cải, đậu tương, lạc, hồ tiêu; mốc xám/ thuốc lá; thối cổ rễ/ hành; thán thư/ xoài, cà phê, điều, chè, thanh long, chôm chôm; sương mai/ nho, dưa chuột, vải, hành; cháy sớm/ cà chua; đốm vòng/ khoai tây; khô vằn, đạo ôn, lem lép hạt/ lúa; đốm quả/ cam; đốm lá, rỉ sắt, khô vằn/ ngô; mốc xám/ rau cải; đốm mắt cua/ mồng tơi; đốm đen, thán thư/ bưởi 70WG: thán thư/ xoài, sương mai/ nho",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 247 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Nofacol 70WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Propineb (min 80%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "thán thư/ ớt, thanh long; đốm vòng/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Hóa chất Phân bón, Thuốc BVTV Dubai",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 247 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Triforce 500WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Trifloxystrobin (min 96%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Danken Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 264 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zinebusa 800WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zineb (min 86%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/cà chua",
+          "don_vi_dang_ky": "Công ty CP Global Farm",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zineb Bul 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zineb (min 86%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "mốc sương/ khoai tây, đốm vòng/ cà chua, lem lép hạt/ lúa, sẹo/ cam, phấn trắng/ nho",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Headline 100CS, 200FS, 250EC",
+          "dang_thuoc_ap_dung": "100CS",
+          "hoat_chat": "Pyraclostrobin (min 95%)",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "100CS: đạo ôn, lem lép hạt/lúa; đốm vòng/ cà chua, phấn trắng/dưa chuột 200FS: xử lý hạt giống điều hoà sinh trưởng/ ngô 250EC: kích thích sinh trưởng/ngô, cà phê, đậu tương, lạc, hoa hồng, khoai lang",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 337 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Hataka WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Bacillus amyloliquefaciens H201",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/cà chua; phấn trắng/dưa chuột",
+          "don_vi_dang_ky": "Công ty TNHH B.Helmer",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 10 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Picoros 300SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Picoxystrobin 250g/l + Prothioconazole 50g/l",
+          "dang_ky_cho": [
+            "đốm vòng/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/cà chua; phấn trắng/hoa hồng; nứt thân xì mủ/sầu riêng",
+          "don_vi_dang_ky": "Công ty TNHH Phú Nông",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 15 của phụ lục"
+        }
+      ]
+    },
+    "Tomato___Late_blight": {
+      "ten": "Cà chua - Sương mai",
+      "vai_tro": "tri_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Marigold 0.36SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Matrine (dịch chiết từ cây khổ sâm) (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "rầy xanh, bọ cánh tơ/ chè; rệp sáp/ cà phê; rầy xanh/ xoài; sâu xanh da láng/ đậu tương; sâu khoang/ lạc; sâu vẽ bùa/ cam; bọ trĩ/ dưa hấu; nhện đỏ/ vải; bọ xít/ điều; sâu đục quả/ chôm chôm; sâu tơ/ bắp cải; thối quả/ xoài; mốc xám/ nho; sương mai/ dưa hấu, cà chua",
+          "don_vi_dang_ky": "Công ty CP Nông dược Nhật Việt",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 121 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Gekko 20SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Amisulbrom (min 96.5%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua, ớt; giả sương mai/dưa chuột; sưng rễ/ bắp cải; xì mủ/ sầu riêng, cam, mít; chết nhanh/hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Nissei Corporation Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 147 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Amtech 100EW",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Anacardic acid",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "thối nhũn/ cải thảo, cải bắp; đốm vòng/ cà tím; giả sương mai/ dưa chuột, dưa lưới; thán thư/ thanh long, vải, xoài; loét/cam; sương mai/ cà chua, hành; thối búp/ chè; mốc xám/dâu tây; héo xanh/ớt; mốc sương/ nho; lem lép hạt/ lúa",
+          "don_vi_dang_ky": "Công ty CP Nông nghiệp HP",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 147 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Amistar® 250 SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin (min 93%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "đốm vòng/ cà chua; mốc sương, lở cổ rễ/khoai tây; thối quả/ca cao; sương mai, thán thư/ dưa hấu; sương mai/ cà chua; đốm nâu/ thanh long; thán thư/cam, xoài, vải, ớt, sầu riêng; đốm lá sigatoka/chuối",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 147 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Hametar 250SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin (min 93%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Sản phẩm Công nghệ cao",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 147 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ameed Plus 560SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 60g/l + Chlorothalonil 500g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "rỉ sắt/ cà phê; thán thư/ ớt, giả sương mai/ dưa chuột; sương mai/ cà chua",
+          "don_vi_dang_ky": "Jiangyin Suli Chemical Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 148 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ortiva® 600SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 100g/l + Chlorothalonil 500g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "thán thư/ xoài; thán thư, đốm vòng/ ớt; giả sương mai/ dưa chuột; nấm hồng/ cà phê; thán thư, sương mai/ dưa hấu; thán thư, rỉ sắt/ cà phê; thán thư, đốm vòng, sương mai/ cà chua; đốm lá/ cà chua; vàng rụng lá, nứt vỏ khô mủ/ cao su",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 149 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Map hero 340WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 60g/kg + Dimethomorph 30g/kg + Fosetyl-aluminium 250g/kg",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "thán thư/cà chua; giả sương mai/ dưa gang; mốc sương/ nho; đốm vòng/ bắp cải; thán thư, sương mai/ dưa hấu; thối thân, đốm nâu/ thanh long; sương mai/ cà chua; nứt thân chảy nhựa/ dưa hấu",
+          "don_vi_dang_ky": "Map Pacific Pte Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 154 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Perolis 170SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 155g/l + Oxathiapiprolin 15g/l",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua; giả sương mai/dưa chuột, dưa hấu",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 157 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Bionite WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Bacillus subtilis",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "đốm phấn vàng, phấn trắng/ dưa chuột, bí xanh; sương mai/ nho; mốc sương/ cà chua; biến màu quả/ vải; héo vàng, chết cây con/ lạc; đen thân/ thuốc lá; đạo ôn, lem lép hạt/ lúa; bệnh còng, chết cây con/ hành tây",
+          "don_vi_dang_ky": "Công ty TNHH Nông Sinh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 160 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Valbon 71.75WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Benthiavalicarb-isopropyl 1.75% + Mancozeb 70.0%",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua, chết nhanh/ hồ tiêu",
+          "don_vi_dang_ky": "Sumitomo Corporation Vietnam LLC.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 161 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "BM Bordeaux M 25WP, 25WG",
+          "dang_thuoc_ap_dung": "25WP",
+          "hoat_chat": "Bordeaux mixture (min 83.05%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "25WP: sương mai/ cà chua, rỉ sắt/ cà phê, sẹo/cam, tảo đỏ/hồ tiêu, vàng rụng lá/cao su, thán thư/ điều 25WG: rỉ sắt/cà phê; nấm hồng/cao su",
+          "don_vi_dang_ky": "Công ty TNHH Ngân Anh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 163 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Roteva 30SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Boscalid 20% + Pyraclostrobin 10%",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua; thán thư/ ớt",
+          "don_vi_dang_ky": "Beijing Bioseen Crop Sciences Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 165 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Senly 2.1SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Carvacrol 0.1% + Eugenol 2%",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "bạc lá, khô vằn/ lúa; phấn trắng/ bí xanh; giả sương mai/ dưa chuột; sương mai/ cà chua; thán thư/ ớt",
+          "don_vi_dang_ky": "Công ty TNHH Trường Thịnh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 166 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Thumb 0.5SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chitosan",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "bạc lá, khô vằn, đạo ôn/ lúa; phấn trắng/ bí xanh; giả sương mai/ dưa chuột; sương mai/ cà chua; thán thư/ ớt; tuyến trùng/cà phê, hồ tiêu; chết nhanh/ hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Nam Bắc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 167 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Rizasa 3SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Oligo-Chitosan",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "đạo ôn, lem lép hạt, kích thích sinh trưởng/ lúa; thối ngọn, kích thích sinh trưởng/ mía; kích thích sinh trưởng/ chè; mốc xám, kích thích sinh trưởng/ dâu tây; phấn trắng, rỉ sắt, kích thích sinh trưởng/ đậu hà lan; mốc sương, kích thích sinh trưởng/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Ngân Anh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 167 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Arygreen 75 WP, 500SC",
+          "dang_thuoc_ap_dung": "500SC",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "75WP: đốm vòng/ cà chua; sương mai/ dưa hấu, vải thiều; đốm lá/ hành; thán thư/ xoài, điều 500SC: thán thư/ điều, xoài; đốm lá/ hành, lạc; giả sương mai/ dưa hấu; sương mai/ cà chua, vải; chết rạp cây con/ ớt, ghẻ sẹo/cam",
+          "don_vi_dang_ky": "Arysta LifeScience Vietnam Co., Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Daconil 75WP, 500SC",
+          "dang_thuoc_ap_dung": "75WP",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "7 5 W P : phấn trắng/ hoa hồng, dưa chuột; đốm lá/ hành, chè; bệnh đổ ngã cây con/ bắp cải, thuốc lá; đạo ôn, khô vằn/ lúa; thán thư/ vải, ớt, xoài, chanh leo, thanh long; sẹo, Melanos/ cam; mốc sương/ khoai tây; giả sương mai/dưa hấu; phấn trắng, mốc sương/ cà chua; sương mai/khoai tây 500SC: đốm lá/lạc; thán thư/xoài, chè, dưa hấu, nhãn, chanh leo; mốc sương/cà chua; giả sương mai/ dưa chuột; đạo ôn, khô vằn, lem lép hạt/ lúa; phấn trắng/ nho, vải; sẹo, Melanos/cam; mốc sương/ khoai tây; sương mai/ súp lơ, mướp; sương mai, thán thư, rỉ sắt/đậu côve; đốm lá/ cà tím; đốm mắt cua, thối cổ rễ/ mồng tơi; đốm mắt cua, phấn trắng/ ớt; lở cổ rễ/ su hào; sương mai, lở cổ rễ, mốc xám/ rau cải; rỉ sắt, sương mai, thán thư/đậu đũa; rỉ trắng/rau muống",
+          "don_vi_dang_ky": "Công ty CP Việt Thắng Group",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Daconil 75WP, 500SC",
+          "dang_thuoc_ap_dung": "500SC",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "7 5 W P : phấn trắng/ hoa hồng, dưa chuột; đốm lá/ hành, chè; bệnh đổ ngã cây con/ bắp cải, thuốc lá; đạo ôn, khô vằn/ lúa; thán thư/ vải, ớt, xoài, chanh leo, thanh long; sẹo, Melanos/ cam; mốc sương/ khoai tây; giả sương mai/dưa hấu; phấn trắng, mốc sương/ cà chua; sương mai/khoai tây 500SC: đốm lá/lạc; thán thư/xoài, chè, dưa hấu, nhãn, chanh leo; mốc sương/cà chua; giả sương mai/ dưa chuột; đạo ôn, khô vằn, lem lép hạt/ lúa; phấn trắng/ nho, vải; sẹo, Melanos/cam; mốc sương/ khoai tây; sương mai/ súp lơ, mướp; sương mai, thán thư, rỉ sắt/đậu côve; đốm lá/ cà tím; đốm mắt cua, thối cổ rễ/ mồng tơi; đốm mắt cua, phấn trắng/ ớt; lở cổ rễ/ su hào; sương mai, lở cổ rễ, mốc xám/ rau cải; rỉ sắt, sương mai, thán thư/đậu đũa; rỉ trắng/rau muống",
+          "don_vi_dang_ky": "Công ty CP Việt Thắng Group",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 168 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sulonil 720SC, 750WP",
+          "dang_thuoc_ap_dung": "720SC",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "720SC: sương mai/ dưa chuột, cà chua; đốm lá/ lạc; giả sương mai/ dưa chuột 750WP: đốm lá/ lạc, mốc sương/ cà chua",
+          "don_vi_dang_ky": "Jiangyin Suli Chemical Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 169 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sulonil 720SC, 750WP",
+          "dang_thuoc_ap_dung": "750WP",
+          "hoat_chat": "Chlorothalonil (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "720SC: sương mai/ dưa chuột, cà chua; đốm lá/ lạc; giả sương mai/ dưa chuột 750WP: đốm lá/ lạc, mốc sương/ cà chua",
+          "don_vi_dang_ky": "Jiangyin Suli Chemical Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 169 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Mixtan 600SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil 500g/l + Dimethomorph 100g/l",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua; giả sương mai/dưa chuột",
+          "don_vi_dang_ky": "Albaugh Asia Pacific Limited",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 170 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Revus Opti® 440SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil 400g/l + Mandipropamid (min 93%) 40g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua, mốc sương/ dưa chuột, nứt dây/ dưa hấu, thán thư/ xoài, đốm vòng, mốc sương/khoai tây, thán thư, thối rễ/hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 170 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Orondis® Opti 406SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorothalonil 400 g/l + Oxathiapiprolin 6g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "giả sương mai/dưa chuột, dưa hấu; sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Syngenta Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 171 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Stifano 5.5SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cucuminoid 5% + Gingerol 0.5%",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "thối nhũn, sương mai/ rau họ thập tự; bạc lá, đốm sọc vi khuẩn/ lúa; thối gốc, chết cây con/ lạc, đậu đũa; héo xanh, mốc sương, héo vàng, xoăn lá/ cà chua, khoai tây; héo xanh, giả sương mai/ dưa chuột, bầu bí; đốm lá, thối gốc, bệnh còng/ hành; chảy gôm, thối nâu quả/ cam, quýt; khô hoa rụng quả/ vải; phồng lá, chấm xám/ chè; đốm đen, sương mai/ hoa hồng",
+          "don_vi_dang_ky": "Công ty TNHH Sản phẩm Công nghệ cao",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 176 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Goalman 100SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid (min 93.5%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Goal",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "NewFami 100SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid (min 93.5%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty CP S New Rice",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ranman 10 SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid (min 93.5%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua, nho, dưa hấu, khoai môn; giả sương mai/ dưa chuột.",
+          "don_vi_dang_ky": "Sumitomo Corporation Vietnam LLC.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Shield-fast 200SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid (min 93.5%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH SX và TM RVAC",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "NBC-Vixlet 48SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 8% + Dimethomorph 40%",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Nam Bắc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Silt cyme 30SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 7.5% + Dimethomorph 22.5%",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn King Elong",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 177 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zomo 400SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 100g/l + Dimethomorph 300g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua; thối thân xì mủ/sầu riêng",
+          "don_vi_dang_ky": "Công ty TNHH TM Vĩnh Thạnh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 178 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Geno 2005 2 SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cytokinin (Zeatin) (min 99%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "tuyến trùng/ dưa hấu, bầu bí, cà phê, hồ tiêu, chè, hoa cúc; tuyến trùng, khô vằn/ lúa; tuyến trùng, mốc xám/ xà lách, cải xanh; héo rũ, tuyến trùng, mốc sương/ cà chua; héo rũ/ lạc; đốm lá/ ngô; thối quả/ vải, nho, nhãn, xoài",
+          "don_vi_dang_ky": "Công ty TNHH XNK Quốc tế SARA",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 182 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sat 4 SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cytosinpeptidemycin",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "bạc lá/ lúa; khảm, héo xanh/ thuốc lá; sương mai, héo xanh, xoăn lá/ cà chua; héo xanh/ bí đao, hồ tiêu; thối nõn/ dứa; đốm lá/ hành; loét, chảy gôm/ cam; thán thư, thối cuống/ nho; thối vi khuẩn/ gừng; thán thư/ xoài, ớt; nứt thân chảy gôm/ dưa hấu; sương mai, phấn trắng, giả sương mai/ dưa chuột",
+          "don_vi_dang_ky": "Công ty TNHH Nam Bắc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 182 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "ADU-Modrich 80WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH ADU Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 190 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cylen 500WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Nông nghiệp Xanh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 190 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Insuran 50WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/ cà chua, giả sương mai/dưa chuột; sọc lá/ngô (xử lý hạt giống); sọc lá/ngô (phun); phấn trắng/ nho; chết nhanh/ hồ tiêu; sương mai /vải, loét sọc mặt cạo/ cao su; xì mủ/ sầu riêng, bưởi, ca cao; sương mai/ dưa hấu; thối quả/ ca cao, sầu riêng, dâu tây; sương mai/khoai tây",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn Lộc Trời",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 190 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Metho fen 50SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH World Vision (VN)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 190 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "TD-Lumordie 500WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Nông Thái Dương",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 191 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Phytocide 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph (min 98%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "giả sương mai/ dưa hấu, loét sọc mặt cạo/ cao su, chết nhanh/ hồ tiêu; sương mai/ vải, cà chua; bạch tạng/ngô",
+          "don_vi_dang_ky": "Công ty CP Hợp Trí Summit",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 191 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Acrobat MZ 90/600 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 9% (90g/kg) + Mancozeb 60% (600g/kg)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ dưa hấu, cà chua; chảy gôm/ cam; chết nhanh/ hồ tiêu; thối thân xì mủ/ sầu riêng; loét sọc mặt cạo/ cao su",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 191 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dimetop 480WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 380g/kg (38%) + Pyraclostrobin 100g/kg (10%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua; đốm nâu/đậu tương",
+          "don_vi_dang_ky": "Công ty CP Kiên Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 193 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Newtrobin 480WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 380g/kg (38%) + Pyraclostrobin 100g/kg (10%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty CP S New Rice",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 193 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Pyramix 660WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dimethomorph 600g/kg + Pyraclostrobin 60g/kg",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH TM Vĩnh Thạnh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 193 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Hope Life 450WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Erythromycin 200g/kg + Oxytetracycline 250g/kg",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "đốm sọc vi khuẩn, bạc lá/ lúa; thối đen/bắp cải; sương mai/cà chua; héo cây con/ dưa hấu; thối củ/gừng; thối nhũn/ hành; thối quả/ xoài",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 194 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Danjiri 10 SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Ethaboxam (min 99.6%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "mốc sương/ nho; sương mai/cà chua, dưa chuột, hoa hồng, dưa hấu; cháy lá/ khoai môn; chết nhanh/ hồ tiêu; xì mủ/ sầu riêng",
+          "don_vi_dang_ky": "Công ty TNHH Hóa chất Sumitomo Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 194 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "PN-Linhcide 1.2 EW",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Eugenol (min 99%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "khô vằn/ lúa; mốc sương/ cà chua; phấn trắng/ dưa chuột; đốm nâu,đốm xám/chè;phấn trắng/hoa hồng",
+          "don_vi_dang_ky": "Công ty TNHH Phương Nam - Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 195 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zorvec Encantia® 330SE",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Famoxadone 300 g/l + Oxathiapiprolin 30 g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua, khoai tây, dưa chuột; chết nhanh/hồ tiêu; xì mủ/sầu riêng",
+          "don_vi_dang_ky": "Công ty TNHH Corteva Agriscience Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 195 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Profiler 711.1WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluopicolide (min 97%) 44.4 g/kg + Fosetyl- alumilium 666.7 g/kg",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/bắp cải, cà chua, nho, vải, nhãn, hành, hoa hồng, cải bẹ xanh; xì mủ/ bưởi; chảy nhựa, xì mủ/cam; nứt thân xì mủ/sầu riêng; giả sương mai/dưa hấu",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 199 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Fluocarb 586.5SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluopicolide 62.5g/l + Propamocarb 524g/l",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH TAT Hà Nội",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 200 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Infinito 687.5SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluopicolide 62.5g/l + Propamocarb hydrochloride 625g/l",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/ cà chua; sương mai/ dưa hấu, dưa chuột, bắp cải, vải",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 200 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Parole 687.5SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluopicolide 62.5g/l + Propamocarb hydrochloride 625g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "giả sương mai/dưa chuột; sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Hoá sinh Á Châu",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 200 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sagoflu Pro 687.5SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluopicolide 62.5g/l + Propamocarb hydrochloride 625g/l",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty CP BVTV Sài gòn",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 200 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Aliette 80 WP, 800 WG",
+          "dang_thuoc_ap_dung": "800WG",
+          "hoat_chat": "Fosetyl-aluminium (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "8 0 W P : sương mai/ hồ tiêu 800WG: lở cổ rễ, chết nhanh/ hồ tiêu; sương mai/ dưa hấu, cà chua, khoai tây, dưa chuột, bắp cải, vải, cải bẹ xanh, hành, hoa hồng; thối quả, xì mủ/ sầu riêng, ca cao; bạc lá/lúa; thối gốc chảy nhựa/ bưởi, cam, quýt; mốc sương/nho",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 202 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Lusatex 5SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Garlic oil 20g/l + Ningnanmycin 30g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "bạc lá, lem lép hạt/ lúa; héo rũ, sương mai/ cà chua; xoăn lá/ ớt; phấn trắng/ nho; chết nhanh/ hồ tiêu; hoa lá/ thuốc lá; chết khô/ dưa chuột",
+          "don_vi_dang_ky": "Công ty TNHH Vật tư NN Phương Đông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 204 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Melody duo 66.75WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Iprovalicarb (min 95%) 55g/kg + Propineb 612.5g/kg",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/ nho, dưa hấu, cà chua, dâu tây; sương mai/ hành, hoa hồng, rau cải; thán thư/ ớt; sương mai, thán thư/ vải",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 219 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Starsuper 10SC, 20WP, 21SL",
+          "dang_thuoc_ap_dung": "10SC,21SL",
+          "hoat_chat": "Kasugamycin 9g/l (1g/kg), (1g/l) + Polyoxin 1g/l (19g/kg), (20g/l)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "10SC, 21SL: đạo ôn, khô vằn, lem lép hạt, bạc lá/ lúa; sẹo/ cam; thối quả/ vải, xoài; sương mai/ cà chua 20WP: phồng lá/chè, héo xanh/dưa chuột; đạo ôn, khô vằn, lem lép hạt, bạc lá/ lúa; sẹo/ cam; thối quả/ vải, xoài; sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH MTV BVTV Omega",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 223 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Starsuper 10SC, 20WP, 21SL",
+          "dang_thuoc_ap_dung": "20WP",
+          "hoat_chat": "Kasugamycin 9g/l (1g/kg), (1g/l) + Polyoxin 1g/l (19g/kg), (20g/l)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "10SC, 21SL: đạo ôn, khô vằn, lem lép hạt, bạc lá/ lúa; sẹo/ cam; thối quả/ vải, xoài; sương mai/ cà chua 20WP: phồng lá/chè, héo xanh/dưa chuột; đạo ôn, khô vằn, lem lép hạt, bạc lá/ lúa; sẹo/ cam; thối quả/ vải, xoài; sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH MTV BVTV Omega",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 223 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "MAP Rota 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Kresoxim-methyl (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "thán thư/ xoài, phấn trắng/nho, giả sương mai/dưa hấu, đốm vòng/cà chua, thán thư/ớt; chết nhanh/hồ tiêu; đốm đen/dâu tây; sương mai/cà chua, sẹo/cam; phấn trắng/ hoa hồng",
+          "don_vi_dang_ky": "Map Pacific Pte Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 225 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Annong Manco 80WP, 300SC",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "8 0 WP: sương mai/ khoai tây, cà chua; thán thư/hoa hồng, xoài; phấn trắng/ nho; lem lép hạt/ lúa 300SC: lem lép hạt/ lúa; rỉ sắt/ cà phê; sương mai/ cà chua, phấn trắng/ nho",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 226 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Annong Manco 80WP, 300SC",
+          "dang_thuoc_ap_dung": "300SC",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "8 0 WP: sương mai/ khoai tây, cà chua; thán thư/hoa hồng, xoài; phấn trắng/ nho; lem lép hạt/ lúa 300SC: lem lép hạt/ lúa; rỉ sắt/ cà phê; sương mai/ cà chua, phấn trắng/ nho",
+          "don_vi_dang_ky": "Công ty TNHH An Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 226 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Camaneb 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty CP TST Cần Thơ",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Đaiman 800WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "lem lép hạt/lúa; mốc sương/ cà chua; chết nhanh/hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Trường Thịnh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dipomate 80 WP, 430SC",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "8 0 W P: sương mai/ cà chua, rỉ sắt/ hoa cúc, lem lép hạt/ lúa 430SC: lem lép hạt/ lúa",
+          "don_vi_dang_ky": "Công ty CP BVTV Sài Gòn",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dithane® M-45 80WP, 600OS",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "80WP: mốc sương/ cà chua, khoai tây; lem lép hạt, đạo ôn/lúa; mốc sương/nho, vải; thán thư/cà phê, xoài, điều; rỉ sắt cà phê. 600OS: nấm hồng, thán thư/cao su; thán thư/điều, xoài, cà phê; rỉ sắt/ cà phê; lem lép hạt/lúa",
+          "don_vi_dang_ky": "Công ty TNHH Arysta LifeScience Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Kingcozeb 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty CP Genta Thụy Sĩ",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 227 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Manthane M 46 37 SC, 80 WP",
+          "dang_thuoc_ap_dung": "37SC",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "3 7 SC: sương mai/ cà chua 80WP: sương mai/ cà chua, vàng rụng lá/cao su",
+          "don_vi_dang_ky": "Công ty TNHH TM - DV Thanh Sơn Hóa Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 228 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Manthane M 46 37 SC, 80 WP",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "3 7 SC: sương mai/ cà chua 80WP: sương mai/ cà chua, vàng rụng lá/cao su",
+          "don_vi_dang_ky": "Công ty TNHH TM - DV Thanh Sơn Hóa Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 228 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Unizebando 800WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty CP SAM",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 229 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Unizeb M-45 75WG, 80 WP",
+          "dang_thuoc_ap_dung": "80WP",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "7 5WG: đốm vòng/ cà chua 80WP: thán thư/ dưa hấu, xoài, thanh long, ớt; rỉ sắt/ lạc; vàng lá/ lúa; sương mai/ cà chua.",
+          "don_vi_dang_ky": "Công ty TNHH UPL Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 229 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Vosong 800WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb (min 85%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ dưa hấu, ghẻ nhám/cam, sương mai/cà chua, đốm lá/hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Nông Nghiệp Xanh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 229 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Propman bul 550SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Mancozeb 301.6g/l + Propamocarb.HCl 248g/l",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua, dưa hấu",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 231 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Verityz 600WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metiram complex 550 g/kg + Pyraclostrobin 50 g/kg",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "thán thư/xoài, thanh long; ghẻ sẹo/ cam; thán thư/ớt; sương mai/hoa hồng; đốm lá sigatoka/chuối; giả sương mai/dưa chuột; mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn Japec",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 233 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cabrio Top 600WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metiram 55% (550g/kg) + Pyraclostrobin 5% (50g/kg)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua, sương mai/ dưa hấu; bệnh sẹo/ cam; giả sương mai/ dưa chuột, sương mai/khoai tây, rỉ sắt/đậu tương; thán thư/ớt, hồ tiêu, xoài, sầu riêng; đốm nâu/thanh long",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 233 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Metrotop 600WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Metiram 55% (550g/kg) + Pyraclostrobin 5% (50g/kg)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty CP Hóa nông AMC",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 234 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cosmos 2SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Ningnanmycin (min 20%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "bạc lá, khô vằn/ lúa; hoa lá, xoăn lá, thán thư/ ớt; phấn trắng, thối rễ, khô dây/ bí xanh; phấn trắng, giả sương mai/ dưa chuột; hoa lá/ thuốc lá; sương mai, xoăn lá/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Nam Bắc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 235 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ditacin 8 SL, 10 WP",
+          "dang_thuoc_ap_dung": "8SL",
+          "hoat_chat": "Ningnanmycin (min 20%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "8SL: héo rũ, bệnh khảm, bệnh sáng gân/ thuốc lá; sương mai/ cà chua; bạc lá/ lúa; thối nõn/ dứa; héo xanh/ lạc, cà chua, dưa chuột, bí xanh 10WP: khảm/ thuốc lá; héo rũ/ lạc",
+          "don_vi_dang_ky": "Công ty TNHH Nông Sinh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 235 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Niclosat 4SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Ningnanmycin (min 20%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "khô vằn, bạc lá/ lúa; lở cổ rễ/ lạc, đậu đỗ, cải bắp; khô cành/ cà phê; lở cổ rễ, sương mai/ cà chua; khô vằn/ ngô; thối gốc/ khoai tây, bí xanh; xoăn lá/ ớt; hoa lá/ thuốc lá; nấm hồng/ cao su",
+          "don_vi_dang_ky": "Công ty TNHH Sản phẩm Công nghệ cao",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 236 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Somec 2 SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Ningnanmycin (min 20%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "bệnh hoa lá/ thuốc lá; bệnh hoa lá, xoăn lá/ ớt; bạc lá/ lúa; thối rễ, khô dây/ bí xanh; phấn trắng/ dưa chuột; sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Nông dược Miền Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 236 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Thaiponbao 40SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Ningnanmycin (min 20%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "phấn trắng/ nho, bạc lá/lúa, thối nhũn/ bắp cải; sương mai, chết cây con/ cà chua; thối quả/ cà phê",
+          "don_vi_dang_ky": "Công ty TNHH - TM Thái Phong",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 237 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Acoustic 5SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Oligosaccharins",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Deutschland Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 237 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "ET-Oligo 30SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Oligosaccharins",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "chấm xám/chè; sương mai/cà chua; đạo ôn/lúa",
+          "don_vi_dang_ky": "Shanghai E-Tong Chemical Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 238 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "KT-Oligosa 0.5SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Oligosaccharins",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "thán thư/ớt, sầu riêng; giả sương mai/dưa hấu; sương mai/cà chua; đạo ôn/lúa",
+          "don_vi_dang_ky": "Công ty TNHH TM DV NN Kiên Thịnh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 238 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Tutola 2.0SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Oligosaccharins",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua; chấm xám/ chè; rỉ sắt/ hoa cúc; đạo ôn/ lúa",
+          "don_vi_dang_ky": "Công ty CP BVTV I TW",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 238 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Quintect 10SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Picarbutrazox (min 94.5%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "giả sương mai/ dưa hấu; sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH FMC Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 241 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Picoros 300SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Picoxystrobin 250g/l + Prothioconazole 50g/l",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "lem lép hạt, đạo ôn/ lúa; đốm nâu/thanh long; nứt thân xì mủ/mít; mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Phú Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 241 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sprayphos 620SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Phosphorous acid",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua; xì mủ/ cam, quýt, sầu riêng; chết nhanh/ hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH SX-TM Tô Ba",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 242 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "5 Lua 3SL, 20WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Polyoxin B",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "phấn trắng/ bầu bí; sương mai/ cà chua; đạo ôn, bạc lá, khô vằn/lúa",
+          "don_vi_dang_ky": "Công ty TNHH Việt Thắng",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 242 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Ellestar 3SL, 20WP, 30SC",
+          "dang_thuoc_ap_dung": "20WP",
+          "hoat_chat": "Polyoxin B",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "3SL: phấn trắng/ bầu bí 20WP: đạo ôn, lem lép hạt, khô vằn/ lúa; phấn trắng/ xoài; lở cổ rễ/ bắp cải; sương mai/ cà chua 30SC: sẹo/ cam",
+          "don_vi_dang_ky": "Công ty CP Thuốc BVTV Việt Trung",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 242 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Paro 722SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Propamocarb.HCl (min 92%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Á Châu Hóa Sinh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 244 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Treppach Bul 607SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Propamocarb.HCl (min 92%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "chết nhanh/ hồ tiêu, sương mai/dưa chuột, xì mủ/sầu riêng; loét sọc mặt cạo/cao su; mốc sương/ cà chua",
+          "don_vi_dang_ky": "Agria S.A.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 244 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Newtracon 70 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Propineb (min 80%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "thán thư/ xoài, cà phê, điều, vải; đạo ôn/ lúa; sương mai/ dưa hấu; đốm lá/ bắp cải, xoài; mốc sương/ nho; thán thư, thối rễ chết nhanh/ hồ tiêu; đốm lá/ lạc, hành; sương mai/ cà chua; lở cổ rễ/ hành; ghẻ sẹo/ cam; vàng lá/ khoai lang",
+          "don_vi_dang_ky": "Công ty TNHH TM Tân Thành",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 247 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Koko 25SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyraclostrobin (min 95%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty CP Nông dược Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 250 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Sunfly SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Rhodopseudomonas palustri PSB-S",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua, đốm lá/ hành",
+          "don_vi_dang_ky": "Công ty TNHH Á Châu Hóa sinh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 252 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Uprise SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Rhodovulum sulfidophilum HNI-1",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua, đốm lá vi khuẩn/ớt, đốm nâu/thanh long",
+          "don_vi_dang_ky": "Công ty CP ACE Biochem Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 252 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Supervery 50WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Streptomycin sulfate",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "đạo ôn, lem lép hạt, bạc lá/ lúa; sẹo/ cam; thối quả/ vải, xoài; sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty CP Thuôc BVTV Việt Trung",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 253 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "TricôĐHCT-Phytoph 108 bào tử/g WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Trichoderma virens 80% (8 x 107 bào tử/g) + Trichoderma hamatum 20% (2 x 107 bào tử/g)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "loét sọc miệng cạo/ cao su; xì mủ/ bưởi, sầu riêng, chết nhanh/ hồ tiêu; thối quả/ vải; thối quả /nhãn; đốm nâu /thanh long; sương mai/cà chua, khoai tây",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn Lộc Trời",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 261 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Biobus 1.00WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Trichoderma viride",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "thối gốc, thối hạch, lở cổ rễ/ bắp cải; héo vàng, lở cổ rễ, mốc sương/ cà chua, khoai tây; thối nhũn, đốm lá/ hành; thán thư/ xoài; xì mủ/ sầu riêng; rỉ sắt, nấm hồng, thối gốc rễ, lở cổ rễ/ cà phê; chấm xám, thối búp/ chè; chết nhanh, thối gốc rễ/ hồ tiêu",
+          "don_vi_dang_ky": "Công ty TNHH Nam Bắc",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 261 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "TP-Zep 18EC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Tổ hợp dầu thực vật (dầu màng tang, dầu sả, dầu hồng, dầu hương nhu, dầu chanh)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "đ ạ o ôn, bạc lá, lem lép hạt, đốm sọc vi khuẩn, khô vằn/ lúa; mốc sương/ cà chua; đốm nâu, đốm xám, thối búp/ chè; phấn trắng, đốm đen/ hoa hồng; nấm muội đen (Capnodium sp)/ nhãn",
+          "don_vi_dang_ky": "Công ty TNHH Thành Phương",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 265 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Tigineb 80 WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zineb (min 86%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua, thối quả/ cam, quýt; thán thư/cà phê; đốm lá/ xà lách xoong, ghẻ sẹo/ quýt",
+          "don_vi_dang_ky": "Công ty CP Vật tư NN Tiền Giang",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zithane Z 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zineb (min 86%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "thối quả/ nho, sương mai/ cà chua",
+          "don_vi_dang_ky": "Công ty CP BVTV I TW",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Zodiac 80WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Zineb (min 86%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "đốm nâu/ lúa, mốc sương/ cà chua",
+          "don_vi_dang_ky": "Asiatic Agricultural Industries Pte Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 268 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Avatop 60WG",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Azoxystrobin 20% + Dimethomorph 40%",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Beijing Bioseen Crop Sciences Co., Ltd",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 10 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Becket 45SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Boscalid 30% + Pyraclostrobin 15%",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Vestaron",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 10 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Cyfarost 100SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid (min 93.5%)",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua",
+          "don_vi_dang_ky": "Công ty CP Kiên Nam",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 11 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "ET-Isac 25SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Cyazofamid 5% + Pyraclostrobin 20%",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "phấn trắng/nho; mốc sương/cà chua; sẹo/cam",
+          "don_vi_dang_ky": "Shanghai E-tong Chemical Co., Ltd.",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 11 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Fluzi 500SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Fluazinam (min 96%)",
+          "dang_ky_cho": [
+            "sương mai/cà chua"
+          ],
+          "nguyen_van": "sương mai/cà chua",
+          "don_vi_dang_ky": "Công ty CP Hợp Trí Summit",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 13 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Dotpha 5SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Oligosaccharins",
+          "dang_ky_cho": [
+            "mốc sương/cà chua"
+          ],
+          "nguyen_van": "mốc sương/cà chua; rỉ sắt/đậu tương, hoa cúc",
+          "don_vi_dang_ky": "Công ty TNHH TM SX Vỹ Tâm",
+          "nguon": "TT 28/2026/TT-BNNMT, trang 15 của phụ lục"
+        }
+      ]
+    },
+    "Tomato___Leaf_Mold": {
+      "ten": "Cà chua - Mốc lá",
+      "vai_tro": "tri_benh",
+      "thuoc": []
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "ten": "Cà chua - Đốm lá Septoria",
+      "vai_tro": "tri_benh",
+      "thuoc": []
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "ten": "Cà chua - Nhện đỏ",
+      "vai_tro": "tri_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Agrovertin 50EC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Abamectin (min 90%)",
+          "dang_ky_cho": [
+            "nhện đỏ/cà chua"
+          ],
+          "nguyen_van": "sâu tơ/ bắp cải, sâu cuốn lá/ lúa, sâu vẽ bùa/ cam; bọ trĩ/ dưa hấu; nhện đỏ/cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Việt Hoá Nông",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 3 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Silsau 6.5EC, 10WP",
+          "dang_thuoc_ap_dung": "10WP",
+          "hoat_chat": "Abamectin (min 90%)",
+          "dang_ky_cho": [
+            "nhện đỏ/cà chua"
+          ],
+          "nguyen_van": "6.5EC: nhện gié, bọ trĩ, sâu cuốn lá, sâu đục bẹ/lúa; sâu tơ, sâu xanh da láng/bắp cải; nhện đỏ/cam; sâu xanh da láng/lạc 10WP: nhện đỏ, bọ cánh tơ, rầy xanh/ chè; sâu đục thân, sâu cuốn lá nhỏ, sâu đục bẹ, nhện gié, bọ trĩ/ lúa; sâu tơ, sâu xanh da láng/ bắp cải; sâu xanh da láng/ lạc, đậu tương, đậu xanh; bọ trĩ/ dưa hấu, dưa chuột; sâu vẽ bùa, nhện đỏ, bọ trĩ/ cà chua, ớt, cam",
+          "don_vi_dang_ky": "Công ty TNHH ADC",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 9 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Anmite 40SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Bifenazate 20% + Spirodiclofen 20%",
+          "dang_ky_cho": [
+            "nhện đỏ/cà chua"
+          ],
+          "nguyen_van": "nhện đỏ/cam, cà chua, dâu tây; rầy phấn/sầu riêng",
+          "don_vi_dang_ky": "Công ty CP Tập đoàn Lộc Trời",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 41 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Prev-AMTM 5.4ME",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "D-limonene (Orange oil) (min 94.5%)",
+          "dang_ky_cho": [
+            "nhện đỏ/cà chua"
+          ],
+          "nguyen_van": "rệp sáp/bưởi; bọ trĩ, nhện đỏ/cà chua; thán thư/ớt",
+          "don_vi_dang_ky": "Oro Agri International B.V.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 71 của phụ lục"
+        }
+      ]
+    },
+    "Tomato___Target_Spot": {
+      "ten": "Cà chua - Đốm mắt cua",
+      "vai_tro": "tri_benh",
+      "thuoc": []
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "ten": "Cà chua - Virus xoăn vàng lá",
+      "vai_tro": "tru_con_trung_truyen_benh",
+      "thuoc": [
+        {
+          "ten_thuong_pham": "Mallot 50DC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Afidopyropen (min 92.5%)",
+          "dang_ky_cho": [
+            "bọ phấn trắng/cà chua"
+          ],
+          "nguyen_van": "rệp sáp/ cà phê, cam; bọ phấn trắng/ sắn, cà chua; bọ trĩ/dưa chuột, ớt",
+          "don_vi_dang_ky": "BASF Vietnam Co., Ltd.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 28 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Xi-men 2SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Bacillus thuringiensis var. kurstaki 1.6% (12.800 IU/mg) + Spinosad 0.4%",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "bọ phấn, dòi đục lá/ cà chua; sâu tơ, rệp muội, sâu xanh/ bắp cải; sâu khoang/ lạc, đậu tương; sâu xanh da láng/ hành; dòi đục lá, nhện đỏ/ dưa chuột; sâu cuốn lá/ lúa",
+          "don_vi_dang_ky": "Công ty TNHH MTV Lucky",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 37 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "TT Checker 270SC",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Chlorfluazuron 110g/l + Dinotefuran 160g/l",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "rầy nâu, sâu đục thân, sâu cuốn lá, rầy lưng trắng, sâu phao/lúa; bọ nhảy/bắp cải, bọ trĩ/chè, bọ phấn/cà chua, rầy/xoài; dòi đục lá/dưa hấu",
+          "don_vi_dang_ky": "Công ty TNHH TM Tân Thành",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 61 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Benevia® 100OD, 200SC",
+          "dang_thuoc_ap_dung": "100OD",
+          "hoat_chat": "Cyantraniliprole (min 93%)",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "100OD: sâu đục thân, sâu cuốn lá, rầy nâu/lúa; bọ trĩ, sâu xanh sọc trắng, dòi đục lá/ dưa hấu; bọ phấn, sâu xanh, dòi đục lá/ cà chua; bọ trĩ/ớt, xoài, hoa cúc; bọ trĩ, dòi đục lá, sâu xanh sọc trắng/ dưa chuột; sâu xanh da láng/ hành; sâu đục quả/bưởi 200SC: dòi đục lá, bọ phấn trắng/cà chua; bọ trĩ, dòi đục lá/ dưa hấu; sâu xanh sọc trắng, bọ trĩ, dòi đục lá/ dưa chuột; bọ trĩ/ớt",
+          "don_vi_dang_ky": "Công ty TNHH FMC Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 64 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Benevia® 100OD, 200SC",
+          "dang_thuoc_ap_dung": "200SC",
+          "hoat_chat": "Cyantraniliprole (min 93%)",
+          "dang_ky_cho": [
+            "bọ phấn trắng/cà chua"
+          ],
+          "nguyen_van": "100OD: sâu đục thân, sâu cuốn lá, rầy nâu/lúa; bọ trĩ, sâu xanh sọc trắng, dòi đục lá/ dưa hấu; bọ phấn, sâu xanh, dòi đục lá/ cà chua; bọ trĩ/ớt, xoài, hoa cúc; bọ trĩ, dòi đục lá, sâu xanh sọc trắng/ dưa chuột; sâu xanh da láng/ hành; sâu đục quả/bưởi 200SC: dòi đục lá, bọ phấn trắng/cà chua; bọ trĩ, dòi đục lá/ dưa hấu; sâu xanh sọc trắng, bọ trĩ, dòi đục lá/ dưa chuột; bọ trĩ/ớt",
+          "don_vi_dang_ky": "Công ty TNHH FMC Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 64 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Chat 20WP",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Dinotefuran (min 89%)",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "r ầ y nâu/ lúa, bọ nhảy/ bắp cải, rầy bông/ xoài, rầy chổng cánh/ cam, bọ phấn/ cà chua, dòi đục lá/ dưa chuột",
+          "don_vi_dang_ky": "Công ty CP SX TM Bio Vina",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 77 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Oshin 1GR, 20WP, 20SG, 100SL",
+          "dang_thuoc_ap_dung": "1GR",
+          "hoat_chat": "Dinotefuran (min 89%)",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "1GR: rầy xanh/ đậu bắp, bọ phấn/cà chua 20WP: rầy nâu/ lúa, rầy/ xoài, dòi đục lá/ dưa chuột, rầy chổng cánh/ cam, bọ phấn/ cà chua, bọ nhảy/ bắp cải, bọ trĩ/ dưa hấu, rệp sáp/ cà phê 20SG: bọ phấn/cà chua, bọ nhảy/cải xanh, rầy xanh/đậu bắp 100SL: rầy xanh, bọ trĩ, bọ xít muỗi/ chè; bọ trĩ/ hoa cúc; bọ phấn/ hoa hồng; rầy nâu/lúa",
+          "don_vi_dang_ky": "Mitsui Chemicals Crop & Life Solutions, Inc.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 77 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Oshin 1GR, 20WP, 20SG, 100SL",
+          "dang_thuoc_ap_dung": "20WP",
+          "hoat_chat": "Dinotefuran (min 89%)",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "1GR: rầy xanh/ đậu bắp, bọ phấn/cà chua 20WP: rầy nâu/ lúa, rầy/ xoài, dòi đục lá/ dưa chuột, rầy chổng cánh/ cam, bọ phấn/ cà chua, bọ nhảy/ bắp cải, bọ trĩ/ dưa hấu, rệp sáp/ cà phê 20SG: bọ phấn/cà chua, bọ nhảy/cải xanh, rầy xanh/đậu bắp 100SL: rầy xanh, bọ trĩ, bọ xít muỗi/ chè; bọ trĩ/ hoa cúc; bọ phấn/ hoa hồng; rầy nâu/lúa",
+          "don_vi_dang_ky": "Mitsui Chemicals Crop & Life Solutions, Inc.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 77 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Oshin 1GR, 20WP, 20SG, 100SL",
+          "dang_thuoc_ap_dung": "20SG",
+          "hoat_chat": "Dinotefuran (min 89%)",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "1GR: rầy xanh/ đậu bắp, bọ phấn/cà chua 20WP: rầy nâu/ lúa, rầy/ xoài, dòi đục lá/ dưa chuột, rầy chổng cánh/ cam, bọ phấn/ cà chua, bọ nhảy/ bắp cải, bọ trĩ/ dưa hấu, rệp sáp/ cà phê 20SG: bọ phấn/cà chua, bọ nhảy/cải xanh, rầy xanh/đậu bắp 100SL: rầy xanh, bọ trĩ, bọ xít muỗi/ chè; bọ trĩ/ hoa cúc; bọ phấn/ hoa hồng; rầy nâu/lúa",
+          "don_vi_dang_ky": "Mitsui Chemicals Crop & Life Solutions, Inc.",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 77 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Bralic-Tỏi Tỏi 1.25SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Garlic juice",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "bọ phấn/ cà chua",
+          "don_vi_dang_ky": "Công ty TNHH Adama Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 106 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Biorepel 10SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Garlic juice",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "rầy xanh, bọ cánh tơ, bọ xít muỗi/ chè; ruồi hại lá/ cải bó xôi; rệp muội/ hoa cúc, cải thảo; bọ phấn/ cà chua; rệp sáp/ cà phê",
+          "don_vi_dang_ky": "Công ty TNHH Ngân Anh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 106 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Vimatrine 0.6 SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Oxymatrine (min 98%)",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "bọ trĩ, nhện đỏ, bọ xít muỗi/ chè; sâu tơ/ rau cải ngọt; ruồi hại lá/ cải bó xôi; bọ phấn, sâu đục quả, sâu xanh da láng/ cà chua; bọ xít muỗi/ điều; sâu cuốn lá/ lúa; bọ trĩ/ dưa hấu",
+          "don_vi_dang_ky": "Công ty CP Thuốc sát trùng Việt Nam",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 126 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Biosun 3EW",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Pyrethrins 2.5% + Rotenone 0.5%",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "rầy xanh, bọ cánh tơ, nhện đỏ, bọ xít muỗi/ chè; sâu tơ/ bắp cải; bọ nhảy/ rau cải; bọ phấn/ cà chua; bọ trĩ/ dưa hấu, thuốc lá, nho",
+          "don_vi_dang_ky": "Công ty TNHH Nông Sinh",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 133 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "Movento 150OD",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Spirotetramat (min 96%)",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "rệp muội/ bắp cải, vải, dưa hấu; bọ trĩ/chè; rệp sáp/ thanh long, nhãn, cà phê, cam, hồ tiêu, xoài, sầu riêng; bọ trĩ, sâu đục quả, bọ phấn/cà chua; sâu tơ/ bắp cải; sâu đục quả, rệp sáp/bưởi; bọ trĩ, bọ phấn/ khoai tây; sâu đục cuống quả/nhãn, vải",
+          "don_vi_dang_ky": "Bayer Vietnam Ltd (BVL)",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 140 của phụ lục"
+        },
+        {
+          "ten_thuong_pham": "MAP Green 6SL",
+          "dang_thuoc_ap_dung": "",
+          "hoat_chat": "Citrus oil",
+          "dang_ky_cho": [
+            "bọ phấn/cà chua"
+          ],
+          "nguyen_van": "thối búp, bọ xít muỗi, sâu cuốn lá/ chè; thán thư/ ớt; mốc sương, bọ trĩ, sâu xanh da láng/ nho; phấn trắng/ bầu bí; bọ phấn/ cà chua; bọ nhảy/ cải ngọt; sâu tơ/ bắp cải; nhện đỏ/ dưa chuột; thán thư/ xoài; nhện lông nhung/nhãn; hỗ trợ tăng hiệu quả của thuốc trừ rệp sáp/cà phê, bọ xít muỗi/điều, chết ẻo cây con/lạc, xì mủ/cam, thán thư/điều; vàng rụng lá/ cao su; thán thư/ cà phê",
+          "don_vi_dang_ky": "Map Pacific Pte Ltd",
+          "nguon": "TT 75/2025/TT-BNNMT, trang 171 của phụ lục"
+        }
+      ]
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "ten": "Cà chua - Virus khảm lá",
+      "vai_tro": "khong_co_thuoc",
+      "thuoc": []
+    }
+  }
+}

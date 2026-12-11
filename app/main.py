@@ -17,6 +17,7 @@ from app.schemas import (
     SensorOut,
 )
 from app.services.classifier import predict_disease
+from app.services.prompt import build_system_prompt
 
 Base.metadata.create_all(bind=engine)
 
@@ -85,18 +86,7 @@ def chat(data: ChatRequest, db: Session = Depends(get_db)):
     if data.include_sensors is False or str(data.include_sensors).strip().lower() in ("false", "0", "no", "off"):
         should_include = False
 
-    target_plant = data.plant if data.plant else "cải bẹ xanh"
-    target_disease = data.disease if data.disease else "bệnh cây trồng"
-
-    system_prompt = f"""
-Bạn là chuyên gia bảo vệ thực vật và nông nghiệp tư vấn cho cây {target_plant} đang gặp vấn đề về {target_disease}.
-BẮT BUỘC TUÂN THỦ CÁC QUY TẮC SAU:
-1. BẮT BUỘC viết hoàn toàn bằng TIẾNG VIỆT CHUẨN CÓ DẤU ĐẦY ĐỦ (tuyệt đối KHÔNG viết không dấu, KHÔNG dùng tiếng Anh).
-2. Chỉ trả về văn bản thuần (plain text), không dùng LaTeX, không dùng định dạng Markdown, không dùng dấu sao, không emoji.
-3. Trình bày tối đa 4 dòng, mỗi dòng ngắn gọn, súc tích, tập trung vào nguyên nhân bệnh và loại thuốc/biện pháp điều trị đặc hiệu cho {target_plant}.
-4. Dòng cuối cùng luôn là khuyến nghị hành động cụ thể cho người nông dân trong 24 giờ tới.
-"""
-
+    averages = None
     if should_include:
         readings = (
             db.query(SensorReading)
@@ -111,22 +101,9 @@ BẮT BUỘC TUÂN THỦ CÁC QUY TẮC SAU:
                 "temperature": fmean(reading.temperature for reading in readings),
                 "n_estimate": fmean(reading.n_estimate for reading in readings),
             }
-            system_prompt = f"""
-Bạn là chuyên gia nông nghiệp tư vấn trồng {target_plant}.
-BẮT BUỘC TUÂN THỦ CÁC QUY TẮC SAU:
-1. BẮT BUỘC viết hoàn toàn bằng TIẾNG VIỆT CHUẨN CÓ DẤU ĐẦY ĐỦ (tuyệt đối KHÔNG viết không dấu).
-2. Chỉ trả về văn bản thuần, không dùng LaTeX, không dùng Markdown, không dấu sao, không emoji.
-3. Tối đa 4 dòng, mỗi dòng ngắn gọn, dễ hiểu.
-4. Nếu có số liệu thì ghi theo dạng: "EC: 1.2 mS/cm".
-5. Dòng cuối luôn là khuyến nghị hành động cụ thể cho 24 giờ tới.
 
-Dữ liệu cảm biến trung bình đo được từ vườn {target_plant}:
-- EC trung bình: {averages['ec']:.2f} mS/cm
-- Độ ẩm trung bình: {averages['moisture']:.2f} %
-- Nhiệt độ trung bình: {averages['temperature']:.2f} °C
-- Dinh dưỡng N ước lượng: {averages['n_estimate']:.2f}
-"""
-    
+    system_prompt = build_system_prompt(disease=data.disease, averages=averages, plant=data.plant)
+
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         raise HTTPException(status_code=500, detail="Chưa cấu hình biến môi trường GEMINI_API_KEY")

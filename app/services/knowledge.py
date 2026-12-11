@@ -1,8 +1,13 @@
 # app/services/knowledge.py
 """
 Bảng tra cứu tri thức bệnh cây trồng cho 15 nhãn của mô hình CNN.
-Cung cấp thông tin tên tiếng Việt, độ nghiêm trọng và khuyến nghị xử lý.
+Cung cấp thông tin tên tiếng Việt, độ nghiêm trọng và biện pháp canh tác.
+Tên thuốc không ghi ở đây mà lấy từ bảng thuốc đăng ký (app/services/drugs.py).
 """
+
+from typing import Optional
+
+from app.services import drugs
 
 DISEASE_KNOWLEDGE = {
     # --- Ớt chuông (Pepper Bell) ---
@@ -10,7 +15,7 @@ DISEASE_KNOWLEDGE = {
         "plant": "Ớt chuông",
         "disease": "Đốm lá vi khuẩn",
         "severity": "Trung bình",
-        "recommendation": "Phun thuốc gốc đồng (Copper Hydroxide hoặc Kasugamycin). Cắt bỏ lá bị bệnh, tránh tưới phun mưa lên tán lá.",
+        "recommendation": "Cắt bỏ lá bị bệnh, tránh tưới phun mưa lên tán lá. Không chăm sóc, thu hái khi lá còn ướt.",
     },
     "Pepper,_bell___healthy": {
         "plant": "Ớt chuông",
@@ -24,13 +29,13 @@ DISEASE_KNOWLEDGE = {
         "plant": "Khoai tây",
         "disease": "Cháy lá sớm (Early Blight)",
         "severity": "Trung bình",
-        "recommendation": "Phun Mancozeb, Chlorothalonil hoặc Difenoconazole. Tỉa bỏ lá già sát gốc, tránh để đất quá ẩm.",
+        "recommendation": "Tỉa bỏ lá già sát gốc, tránh để đất quá ẩm. Bón đủ đạm và kali để cây không suy yếu.",
     },
     "Potato___Late_blight": {
         "plant": "Khoai tây",
         "disease": "Mốc sương / Bệnh sương mai (Late Blight)",
         "severity": "Nghiêm trọng",
-        "recommendation": "Cần can thiệp ngay: Phun Metalaxyl, Dimethomorph hoặc Cymoxanil. Tiêu hủy triệt để cây bệnh nặng để tránh lây lan nhanh trong vườn.",
+        "recommendation": "Cần can thiệp ngay: tiêu hủy triệt để cây bệnh nặng để tránh lây lan nhanh trong vườn, giữ rãnh thoát nước tốt.",
     },
     "Potato___healthy": {
         "plant": "Khoai tây",
@@ -44,55 +49,55 @@ DISEASE_KNOWLEDGE = {
         "plant": "Cà chua",
         "disease": "Đốm lá vi khuẩn (Bacterial Spot)",
         "severity": "Trung bình",
-        "recommendation": "Phun thuốc gốc đồng kết hợp Mancozeb. Không tỉa cành khi lá còn ướt sương, cải thiện thông thoáng luống trồng.",
+        "recommendation": "Không tỉa cành khi lá còn ướt sương, cải thiện thông thoáng luống trồng, tưới nhỏ giọt thay vì phun mưa.",
     },
     "Tomato___Early_blight": {
         "plant": "Cà chua",
         "disease": "Đốm vòng / Cháy lá sớm (Early Blight)",
         "severity": "Trung bình",
-        "recommendation": "Phun thuốc luân phiên Azoxystrobin, Mancozeb hoặc Chlorothalonil. Làm sạch tàn dư lá bệnh dưới gốc, giảm độ ẩm mặt đất.",
+        "recommendation": "Làm sạch tàn dư lá bệnh dưới gốc, tỉa lá già sát đất, giảm độ ẩm mặt đất.",
     },
     "Tomato___Late_blight": {
         "plant": "Cà chua",
         "disease": "Sương mai / Mốc sương (Late Blight)",
         "severity": "Nghiêm trọng",
-        "recommendation": "Bệnh lây lan rất nhanh: Phun ngay Metalaxyl, Mancozeb hoặc Fosetyl-Aluminium. Cách ly cây bệnh, giảm tưới nước và giữ vườn khô ráo.",
+        "recommendation": "Bệnh lây lan rất nhanh: cách ly và tiêu hủy cây bệnh, giảm tưới nước và giữ vườn khô ráo.",
     },
     "Tomato___Leaf_Mold": {
         "plant": "Cà chua",
         "disease": "Mốc lá cà chua (Leaf Mold)",
         "severity": "Nhẹ",
-        "recommendation": "Tăng cường thông gió nhà màng/vườn trồng để giảm ẩm không khí (>85%). Phun thuốc gốc đồng hoặc Chlorothalonil nếu vết bệnh lan rộng.",
+        "recommendation": "Tăng cường thông gió nhà màng/vườn trồng để giữ ẩm không khí dưới 85%. Tỉa lá gốc cho thoáng, tưới vào buổi sáng.",
     },
     "Tomato___Septoria_leaf_spot": {
         "plant": "Cà chua",
         "disease": "Đốm lá Septoria",
         "severity": "Trung bình",
-        "recommendation": "Cắt tỉa lá sát gốc bị đốm đốm xám viền đen. Phun thuốc trừ nấm Chlorothalonil, Mancozeb hoặc gốc đồng.",
+        "recommendation": "Cắt tỉa lá sát gốc có đốm xám viền nâu, phủ gốc để đất không bắn lên lá, dọn sạch tàn dư cuối vụ.",
     },
     "Tomato___Spider_mites Two-spotted_spider_mite": {
         "plant": "Cà chua",
         "disease": "Nhện đỏ hại lá (Two-spotted Spider Mite)",
         "severity": "Trung bình",
-        "recommendation": "Phun dầu khoáng sinh học, Abamectin hoặc Fenpyroximate vào mặt dưới của lá. Tăng độ ẩm tán lá để hạn chế nhện phát triển.",
+        "recommendation": "Tưới đủ ẩm, tránh để cây khô hạn. Phun nước vào mặt dưới lá để rửa trôi nhện, ngắt bỏ lá bị hại nặng.",
     },
     "Tomato___Target_Spot": {
         "plant": "Cà chua",
         "disease": "Đốm mục tiêu / Đốm mắt cua (Target Spot)",
         "severity": "Trung bình",
-        "recommendation": "Phun thuốc Azoxystrobin, Pyraclostrobin hoặc Chlorothalonil. Vệ sinh tàn dư cây bệnh và duy trì luống trồng khô ráo.",
+        "recommendation": "Tỉa tán cho thông thoáng, tưới nhỏ giọt, vệ sinh tàn dư cây bệnh và duy trì luống trồng khô ráo.",
     },
     "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
         "plant": "Cà chua",
         "disease": "Virus xoăn vàng lá (TYLCV)",
         "severity": "Nghiêm trọng",
-        "recommendation": "Bệnh do bọ trĩ/bọ phấn trắng truyền: Phun thuốc diệt bọ phấn (Imidacloprid, Thiamethoxam). Nhổ bỏ tiêu hủy ngay cây nhiễm virus để tránh lây đàn.",
+        "recommendation": "Bệnh do bọ phấn trắng truyền. Nhổ bỏ tiêu hủy ngay cây nhiễm virus, treo bẫy dính vàng, dùng lưới chắn côn trùng cho cây con.",
     },
     "Tomato___Tomato_mosaic_virus": {
         "plant": "Cà chua",
         "disease": "Virus khảm lá cà chua (ToMV)",
         "severity": "Nghiêm trọng",
-        "recommendation": "Không có thuốc trị virus: Nhổ bỏ và tiêu hủy cây bệnh, khử trùng dụng cụ làm vườn bằng xà phòng/cồn để tránh lây qua tiếp xúc.",
+        "recommendation": "Nhổ bỏ và tiêu hủy cây bệnh. Rửa tay bằng xà phòng, khử trùng dụng cụ làm vườn bằng nước Javel pha loãng 1:9 để tránh lây qua tiếp xúc.",
     },
     "Tomato___healthy": {
         "plant": "Cà chua",
@@ -102,10 +107,34 @@ DISEASE_KNOWLEDGE = {
     },
 }
 
+def find_label(plant: Optional[str], disease: Optional[str]) -> Optional[str]:
+    """Tìm nhãn mô hình từ tên tiếng Việt mà app gửi lên."""
+    for label, info in DISEASE_KNOWLEDGE.items():
+        if info["plant"] == plant and info["disease"] == disease:
+            return label
+    return None
+
+
+def drug_note(label: str) -> str:
+    """Câu về thuốc để nối vào khuyến nghị; rỗng nếu cây khỏe hoặc nhãn lạ."""
+    if not drugs.has_entry(label):
+        return ""
+    names = drugs.suggest(label)
+    if not names:
+        return "Chưa có thuốc nào được đăng ký cho bệnh này, hãy hỏi cán bộ khuyến nông."
+    intro = ("Không có thuốc chữa virus. Thuốc đăng ký trừ bọ phấn truyền bệnh"
+             if drugs.is_vector_control(label) else "Thuốc được đăng ký")
+    return f"{intro}: {'; '.join(names)}. Dùng đúng liều và thời gian cách ly ghi trên nhãn."
+
+
 def get_disease_info(raw_label: str) -> dict:
     """Tra cứu thông tin tiếng Việt từ nhãn gốc mô hình."""
     if raw_label in DISEASE_KNOWLEDGE:
-        return DISEASE_KNOWLEDGE[raw_label]
+        info = DISEASE_KNOWLEDGE[raw_label]
+        note = drug_note(raw_label)
+        if note:
+            return {**info, "recommendation": f"{info['recommendation']} {note}"}
+        return info
     
     # Fallback nếu gặp nhãn lạ
     parts = raw_label.split("___")

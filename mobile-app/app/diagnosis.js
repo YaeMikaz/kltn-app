@@ -28,7 +28,7 @@ function getErrorMessage(error) {
 
 function getSeverityConfig(severity, colors) {
   const s = (severity || '').toLowerCase();
-  if (s.includes('nặng') || s.includes('cao')) {
+  if (s.includes('nghiêm trọng') || s.includes('nặng') || s.includes('cao')) {
     return { color: colors.danger, bg: colors.dangerSoft, label: 'Nghiêm trọng', icon: 'alert' };
   }
   if (s.includes('trung bình') || s.includes('vừa')) {
@@ -329,7 +329,7 @@ export default function DiagnosisScreen() {
                   pathname: '/chatbot',
                   params: {
                     initialQuestion: prompt,
-                    includeSensors: 'false',
+                    includeSensors: 'true',
                     plant: result.plant,
                     disease: result.disease,
                     contextTs: String(Date.now()),

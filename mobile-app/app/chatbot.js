@@ -136,6 +136,7 @@ export default function ChatbotScreen() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [chatContext, setChatContext] = useState(DEFAULT_CHAT_CONTEXT);
+  const [historyLoaded, setHistoryLoaded] = useState(false);
 
   const nextId = () => {
     idRef.current += 1;
@@ -158,7 +159,11 @@ export default function ChatbotScreen() {
         if (storedMessages) {
           const parsed = JSON.parse(storedMessages);
           if (Array.isArray(parsed)) {
-            setMessages(parsed);
+            setMessages((prev) => {
+              const existingIds = new Set(prev.map((item) => item.id));
+              const restored = parsed.filter((item) => !existingIds.has(item.id));
+              return [...prev, ...restored];
+            });
           }
         }
         if (storedContext) {
@@ -172,6 +177,7 @@ export default function ChatbotScreen() {
         console.error('Lỗi khi tải lịch sử chat:', e);
       } finally {
         isLoadedRef.current = true;
+        setHistoryLoaded(true);
       }
     };
     loadChatHistory();
@@ -242,6 +248,7 @@ export default function ChatbotScreen() {
 
   // Handle auto-prompt passed from Diagnosis screen or navigation params
   useEffect(() => {
+    if (!historyLoaded) return;
     const prompt = params?.initialQuestion;
     if (!prompt) return;
     const promptKey = `${prompt}|${params?.contextTs || ''}`;
@@ -253,6 +260,7 @@ export default function ChatbotScreen() {
       includeSensors: params?.includeSensors !== 'false',
     });
   }, [
+    historyLoaded,
     params?.initialQuestion,
     params?.includeSensors,
     params?.plant,
