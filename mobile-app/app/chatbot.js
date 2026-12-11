@@ -42,9 +42,10 @@ function simplifyAnswerText(rawText) {
     .replace(/\\degree/g, '°')
     .replace(/\\[a-zA-Z]+/g, '')
     .trim();
-  if (text.length > 600) {
-    text = `${text.slice(0, 600).trim()}...`;
-  }
+  // Tạm tắt giới hạn độ dài để không cắt mất phần "Tài liệu tham khảo" ở cuối câu trả lời.
+  // if (text.length > 600) {
+  //   text = `${text.slice(0, 600).trim()}...`;
+  // }
   return text || 'Không có phản hồi từ trợ lý AI.';
 }
 
