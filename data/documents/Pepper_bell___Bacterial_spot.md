@@ -1,16 +1,23 @@
 # Ớt chuông - Đốm lá vi khuẩn
 nhan: Pepper,_bell___Bacterial_spot
 
-## Nguyên nhân và lây lan
-nguon: University of Minnesota Extension và UC IPM, bản tổng hợp tiếng Việt
-tep:
-xac_minh: khong
+## Triệu chứng
+nguon: NC State Extension, Bacterial Spot of Pepper and Tomato
+tep: data/sources/ncsu_bacterial_spot.html
+xac_minh: co
 
-Bệnh do vi khuẩn Xanthomonas, lây rất nhanh qua hạt giống nhiễm bệnh, nước mưa bắn và thao tác chăm sóc khi lá còn ướt, nhất là khi trời nóng ẩm 24-30°C.
+Bệnh do vi khuẩn Xanthomonas, gây đốm trên lá và quả. Lá ớt bị bệnh rụng sớm, làm quả phơi ra nắng và bị cháy nắng.
+
+## Nguyên nhân và lây lan
+nguon: NC State Extension, Bacterial Spot of Pepper and Tomato
+tep: data/sources/ncsu_bacterial_spot.html
+xac_minh: co
+
+Nguồn bệnh có thể là hạt giống, cây con, cây ớt và cà chua mọc tự phát, tàn dư cây trồng nhiễm bệnh. Bệnh phát triển mạnh khi nhiệt độ khoảng 24-30°C, mưa nhiều, ẩm độ cao. Vi khuẩn lan trong ruộng nhờ mưa kèm gió, giọt nước tưới và việc chạm vào cây khi còn ướt; lá ướt càng lâu càng dễ nhiễm.
 
 ## Biện pháp canh tác
-nguon: University of Minnesota Extension và UC IPM, bản tổng hợp tiếng Việt
-tep:
-xac_minh: khong
+nguon: NC State Extension, Bacterial Spot of Pepper and Tomato
+tep: data/sources/ncsu_bacterial_spot.html
+xac_minh: co
 
-Dùng hạt giống sạch bệnh hoặc giống kháng; hạt tự để giống thì xử lý nước nóng 50°C trong 25 phút. Tưới nhỏ giọt thay cho tưới phun mưa; không tỉa cành, thu hái khi lá ướt. Luân canh với cây khác họ cà 1-2 năm, tiêu hủy tàn dư ngay sau thu hoạch.
+Dùng hạt giống được chứng nhận sạch bệnh và cây con khỏe; kiểm tra kỹ và loại cây con bị bệnh. Có thể xử lý hạt bằng nước nóng hoặc nước tẩy pha loãng, nên thử trên ít hạt trước vì có thể giảm nảy mầm. Không phun, buộc, thu hái hay chạm vào cây khi còn ướt. Luân canh với cây khác họ cà, tránh ruộng đã trồng ớt hoặc cà chua trong vòng một năm. Diệt cỏ dại họ cà quanh ruộng.

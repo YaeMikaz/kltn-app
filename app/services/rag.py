@@ -97,8 +97,8 @@ def retrieve(question: str, label: Optional[str], embed=gemini_embed, db_path=DB
 
 
 def format_sources(passages: List[Dict]) -> str:
-    """Dòng ghi nguồn gắn dưới câu trả lời."""
+    """Dòng liệt kê tài liệu đã đưa cho LLM (không phải câu nào cũng dùng hết)."""
     names = dict.fromkeys(
         p["source"] if p["verified"] else f"{p['source']} (chưa xác minh)" for p in passages
     )
-    return f"Tài liệu tham khảo: {'; '.join(names)}" if names else ""
+    return f"Tài liệu đã tra cứu: {'; '.join(names)}" if names else ""

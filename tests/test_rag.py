@@ -40,6 +40,26 @@ class DocumentTest(unittest.TestCase):
             self.assertIsNone(re.search(r"\d+(\.\d+)?\s?(EC|WP|SC|WG|SL|OD)\b", chunk["text"]), chunk["id"])
 
 
+class SourceTest(unittest.TestCase):
+    def test_moi_doan_deu_da_xac_minh(self):
+        for chunk in rag.load_chunks():
+            with self.subTest(chunk["id"]):
+                self.assertTrue(chunk["verified"])
+
+    def test_moi_doan_deu_co_ban_sao_nguon_tren_may(self):
+        root = rag.DATA_DIR.parent
+        for path in rag.DOCUMENTS_DIR.glob("*.md"):
+            files = re.findall(r"^tep:(.*)$", path.read_text(encoding="utf-8"), re.M)
+            for name in files:
+                with self.subTest(document=path.name, source=name):
+                    self.assertTrue(name.strip(), "thiếu đường dẫn bản sao")
+                    self.assertTrue((root / name.strip()).is_file())
+
+    def test_moc_suong_khoai_tay_co_doan_trieu_chung(self):
+        titles = {c["title"] for c in rag.load_chunks()}
+        self.assertIn("Khoai tây - Mốc sương: Triệu chứng", titles)
+
+
 class RetrieveTest(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
@@ -84,7 +104,7 @@ class AnswerTest(unittest.TestCase):
 
     def test_ghi_nguon_khong_lap_va_danh_dau_chua_xac_minh(self):
         self.assertEqual(rag.format_sources(self.PASSAGES),
-                         "Tài liệu tham khảo: Nguồn A; Nguồn B (chưa xác minh)")
+                         "Tài liệu đã tra cứu: Nguồn A; Nguồn B (chưa xác minh)")
 
     def test_khong_co_doan_nao_thi_khong_ghi_nguon(self):
         self.assertEqual(rag.format_sources([]), "")

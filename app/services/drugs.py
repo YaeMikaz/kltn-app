@@ -5,6 +5,7 @@ Dữ liệu trích từ Danh mục chính thức bằng tools/extract_thuoc.py. 
 """
 
 import json
+import re
 from pathlib import Path
 from typing import List, Optional
 
@@ -36,6 +37,22 @@ def has_entry(label: Optional[str]) -> bool:
 def is_vector_control(label: str) -> bool:
     """Bệnh virus: thuốc chỉ trừ côn trùng truyền bệnh, không chữa được cây."""
     return TABLE[label]["vai_tro"] == "tru_con_trung_truyen_benh"
+
+
+def _plain(name: str) -> str:
+    """Chữ thường, bỏ ®, gạch nối thành dấu cách."""
+    return name.replace("®", "").replace("-", " ").lower()
+
+
+def mentions_drug(text: str, label: Optional[str]) -> bool:
+    """Câu trả lời có nêu tên thương phẩm nào đã đăng ký cho bệnh này không."""
+    plain = _plain(text)
+    for drug in TABLE.get(label, {}).get("thuoc", []):
+        # Bỏ phần dạng thuốc: "Revus Opti 440SC" -> "revus opti"
+        base = _plain(re.split(r"\s+(?=\d)|\s+(?:SC|WP|EC|WG|SL)\b", drug["ten_thuong_pham"])[0]).strip()
+        if re.search(rf"(?<!\w){re.escape(base)}(?!\w)", plain):
+            return True
+    return False
 
 
 def suggest(label: str) -> List[str]:

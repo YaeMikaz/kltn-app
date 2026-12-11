@@ -16,10 +16,11 @@ from app.schemas import (
     SensorIn,
     SensorOut,
 )
+from app.services import answer as answers
 from app.services import rag
 from app.services.classifier import predict_disease
 from app.services.knowledge import find_label
-from app.services.prompt import OUT_OF_SCOPE_REPLY, build_system_prompt
+from app.services.prompt import build_system_prompt
 
 Base.metadata.create_all(bind=engine)
 
@@ -108,7 +109,8 @@ def chat(data: ChatRequest, db: Session = Depends(get_db)):
     if not api_key:
         raise HTTPException(status_code=500, detail="Chưa cấu hình biến môi trường GEMINI_API_KEY")
 
-    passages = rag.retrieve(data.question, find_label(data.plant, data.disease))
+    label = find_label(data.plant, data.disease)
+    passages = rag.retrieve(data.question, label)
     system_prompt = build_system_prompt(
         disease=data.disease, averages=averages, plant=data.plant, passages=passages
     )
@@ -126,8 +128,4 @@ def chat(data: ChatRequest, db: Session = Depends(get_db)):
     except Exception as error:
         raise HTTPException(status_code=500, detail=f"Gemini API lỗi: {error}") from error
 
-    sources = rag.format_sources(passages)
-    if sources and OUT_OF_SCOPE_REPLY not in answer:
-        answer = f"{answer.strip()}\n\n{sources}"
-
-    return ChatResponse(answer=answer)
+    return ChatResponse(answer=answers.finalize(answer, passages, label))

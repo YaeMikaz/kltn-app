@@ -8,9 +8,16 @@ xac_minh: co
 
 Triệu chứng thay đổi tùy chủng virus, thường gặp nhất là cây cằn lại và mọc thành bụi, điểm sinh trưởng xoăn, cuống lá ngắn, lá nhỏ bất thường. Lá già chuyển màu vàng, xanh loang lổ, về sau có dạng dây giày hoặc lá dương xỉ.
 
-## Lây lan và phòng bệnh
-nguon: NC State Extension và UMN Extension, bản tổng hợp tiếng Việt
-tep:
-xac_minh: khong
+## Đường lây
+nguon: NC State Extension, Tobamoviruses that affect tomato
+tep: data/sources/ncsu_tobamoviruses.html
+xac_minh: co
 
-Virus lây rất mạnh qua tiếp xúc: tay người, kéo tỉa, quần áo, cọc giàn, và qua hạt giống; tồn tại nhiều năm trong tàn dư khô. Không có thuốc chữa. Chọn giống kháng và hạt sạch; không hút thuốc lá trước khi chạm vào cây; rửa tay bằng xà phòng; khử trùng dụng cụ; nhổ bỏ cây bệnh và không ủ làm phân.
+Virus lây rất mạnh qua cây con, hạt giống, dụng cụ, ghép cây, nhựa cây, và phổ biến nhất là qua tay người làm. Côn trùng thường không truyền bệnh. Virus tồn tại lâu trong tàn dư cây và đất.
+
+## Phòng bệnh
+nguon: NC State Extension, Tobamoviruses that affect tomato
+tep: data/sources/ncsu_tobamoviruses.html
+xac_minh: co
+
+Không có cách chữa cây đã nhiễm và hiện không có thuốc hóa học nào trị được. Khử trùng dụng cụ và bề mặt làm việc trước khi trồng. Loại bỏ cây bệnh, đất nhiễm bệnh và lá khô. Luân canh với cây kháng hoặc không phải ký chủ. Dùng giống cà chua kháng bệnh.

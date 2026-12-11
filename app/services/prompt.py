@@ -59,7 +59,8 @@ def disease_reference(plant: str, label: Optional[str]) -> str:
         text += "Về thuốc: không có thuốc chữa virus, các thuốc dưới đây chỉ trừ bọ phấn truyền bệnh.\n"
     text += f"DANH SÁCH THUỐC được đăng ký theo {drugs.SOURCE}:\n"
     text += "".join(f"- {name}\n" for name in names)
-    text += "Khi nêu thuốc, nói rõ nguồn và dặn dùng đúng liều, thời gian cách ly ghi trên nhãn.\n"
+    text += "Danh sách này lấy từ Thông tư, không phải từ tài liệu khuyến nông.\n"
+    text += "Khi nêu thuốc, dặn dùng đúng liều, thời gian cách ly ghi trên nhãn.\n"
     return text
 
 
@@ -76,10 +77,14 @@ def build_system_prompt(disease: Optional[str] = None, averages: Optional[Dict[s
     prompt = f"""
 Bạn là chuyên gia nông nghiệp tư vấn chăm sóc cây {plant}.
 BẮT BUỘC TUÂN THỦ CÁC QUY TẮC SAU:
-1. Chỉ trả lời câu hỏi về trồng, tưới, bón phân, đất, sâu bệnh và thu hoạch cây {plant}.
-   Với câu hỏi ngoài phạm vi này, chỉ trả lời đúng một câu: "{OUT_OF_SCOPE_REPLY}"
-2. Chỉ đưa ra liều lượng, tên thuốc và quy trình có trong TÀI LIỆU THAM CHIẾU bên dưới.
-   Nếu tài liệu không đề cập, hãy nói rõ là chưa có thông tin và khuyên hỏi cán bộ khuyến nông.
+1. Mọi câu hỏi về cây {plant} đều trong phạm vi: triệu chứng, nguyên nhân, thời tiết làm bệnh phát triển,
+   đường lây, cách phòng, cách xử lý, thuốc, trồng, tưới, bón phân, đất, thu hoạch.
+   Khi người dùng nói "bệnh này" hoặc "cây của tôi", hiểu là bệnh đã được chẩn đoán.
+   Chỉ khi câu hỏi không liên quan gì đến trồng trọt mới trả lời đúng một câu: "{OUT_OF_SCOPE_REPLY}"
+2. Chỉ đưa ra thông tin, liều lượng, tên thuốc và quy trình có trong TÀI LIỆU THAM CHIẾU bên dưới.
+   Nếu tài liệu không đề cập điều được hỏi, hãy nói rõ là chưa có thông tin và khuyên hỏi cán bộ khuyến nông;
+   không dùng câu từ chối ở quy tắc 1 và không thay bằng thông tin khác.
+   Chỉ nêu tên thuốc khi người dùng hỏi về thuốc hoặc cách trị bệnh.
 3. Viết hoàn toàn bằng tiếng Việt có dấu. Chỉ dùng văn bản thuần, không Markdown, không LaTeX, không emoji.
 4. Tối đa 4 dòng, mỗi dòng ngắn gọn, dễ hiểu.
 5. Dòng cuối là việc cụ thể người trồng nên làm trong 24 giờ tới.
