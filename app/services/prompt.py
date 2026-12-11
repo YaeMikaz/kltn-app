@@ -8,7 +8,7 @@ Tài liệu tham chiếu tùy theo cây: cải xanh dùng tài liệu khuyến n
 cà chua, khoai tây, ớt chuông dùng biện pháp canh tác và bảng thuốc đăng ký của bệnh đã chẩn đoán.
 """
 
-from typing import Dict, Optional
+from typing import Dict, List, Optional
 
 from app.services import drugs
 from app.services.knowledge import DISEASE_KNOWLEDGE, find_label
@@ -64,12 +64,15 @@ def disease_reference(plant: str, label: Optional[str]) -> str:
 
 
 def build_system_prompt(disease: Optional[str] = None, averages: Optional[Dict[str, float]] = None,
-                        plant: Optional[str] = None) -> str:
+                        plant: Optional[str] = None, passages: Optional[List[Dict]] = None) -> str:
     plant = plant or "cải bẹ xanh"
     if any(info["plant"] == plant for info in DISEASE_KNOWLEDGE.values()):
         reference = disease_reference(plant, find_label(plant, disease))
     else:
         reference = FARMING_GUIDE
+    if passages:
+        reference += "\nTRÍCH TỪ TÀI LIỆU KHUYẾN NÔNG:\n"
+        reference += "".join(f"[{p['title']}] {p['text']}\n" for p in passages)
     prompt = f"""
 Bạn là chuyên gia nông nghiệp tư vấn chăm sóc cây {plant}.
 BẮT BUỘC TUÂN THỦ CÁC QUY TẮC SAU:

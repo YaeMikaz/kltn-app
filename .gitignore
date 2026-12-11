@@ -10,6 +10,7 @@ env/
 !.env.example
 *.db
 *.sqlite3
+data/chroma/
 
 # Expo / React Native
 node_modules/
