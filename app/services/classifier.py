@@ -19,25 +19,38 @@ DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.path.join(os.path.dirname(CURRENT_DIR), "ml")
-MODEL_PATH = os.path.join(MODEL_DIR, "plant_disease_model.pth")
-CLASS_NAMES_PATH = os.path.join(MODEL_DIR, "class_names.json")
+# Mỗi loại cây có một mô hình riêng. "default" = mô hình 15 lớp cũ (cà chua, khoai tây, ớt chuông).
+# prefix được ghép vào nhãn thô để tra cứu bảng tri thức (knowledge.py) không bị trùng tên lớp.
+CROPS = {
+    "default": {"model": "plant_disease_model.pth", "classes": "class_names.json", "prefix": ""},
+    "cai_be_xanh": {"model": "cai_be_xanh_model.pth", "classes": "cai_be_xanh_class_names.json",
+                    "prefix": "CaiBeXanh___"},
+}
+_LOADED: Dict[str, Dict[str, Any]] = {}
 
-# 1. Load danh sách nhãn lớp
-with open(CLASS_NAMES_PATH, "r", encoding="utf-8") as f:
-    CLASS_NAMES: List[str] = json.load(f)
 
+def _load(crop: str) -> Dict[str, Any]:
+    """Nạp mô hình của một loại cây (một lần, rồi giữ trong bộ nhớ)."""
+    if crop not in CROPS:
+        raise ValueError(f"Loại cây không hỗ trợ: {crop!r}. Hỗ trợ: {sorted(CROPS)}")
+    if crop not in _LOADED:
+        cfg = CROPS[crop]
+        with open(os.path.join(MODEL_DIR, cfg["classes"]), "r", encoding="utf-8") as f:
+            names: List[str] = json.load(f)
+        checkpoint = torch.load(os.path.join(MODEL_DIR, cfg["model"]), map_location=DEVICE, weights_only=False)
+        net = models.efficientnet_b0(weights=None)
+        net.classifier = nn.Sequential(nn.Dropout(0.3), nn.Linear(net.classifier[1].in_features, len(names)))
+        net.load_state_dict(checkpoint["model_state"])
+        net.to(DEVICE)
+        net.eval()
+        _LOADED[crop] = {"model": net, "names": names, "prefix": cfg["prefix"]}
+    return _LOADED[crop]
+
+
+# Mô hình mặc định nạp ngay khi import (lỗi file thiếu báo sớm); mô hình khác nạp khi dùng lần đầu
+model = _load("default")["model"]
+CLASS_NAMES: List[str] = _LOADED["default"]["names"]
 NUM_CLASSES = len(CLASS_NAMES)
-
-# 2. Khởi tạo và nạp trọng số mô hình một lần duy nhất khi import
-checkpoint = torch.load(MODEL_PATH, map_location=DEVICE, weights_only=False)
-model = models.efficientnet_b0(weights=None)
-model.classifier = nn.Sequential(
-    nn.Dropout(0.3),
-    nn.Linear(model.classifier[1].in_features, NUM_CLASSES)
-)
-model.load_state_dict(checkpoint["model_state"])
-model.to(DEVICE)
-model.eval()
 
 # 3. Pipeline tiền xử lý ảnh
 TRANSFORM = transforms.Compose([
@@ -50,24 +63,26 @@ TRANSFORM = transforms.Compose([
 ])
 
 
-def predict_disease(image_bytes: bytes) -> Dict[str, Any]:
+def predict_disease(image_bytes: bytes, crop: str = "default") -> Dict[str, Any]:
     """
-    Nhận dữ liệu byte ảnh, tiền xử lý, suy luận qua mô hình CNN và trả về kết quả tiếng Việt.
+    Nhận dữ liệu byte ảnh, tiền xử lý, suy luận qua mô hình CNN của loại cây `crop` và trả về kết quả tiếng Việt.
     """
+    bundle = _load(crop)
+    net, names, prefix = bundle["model"], bundle["names"], bundle["prefix"]
     image = Image.open(BytesIO(image_bytes)).convert("RGB")
     tensor = TRANSFORM(image).unsqueeze(0).to(DEVICE)
 
     with torch.no_grad():
-        outputs = model(tensor)
+        outputs = net(tensor)
         probs = torch.softmax(outputs, dim=1)[0]
-        topk = torch.topk(probs, k=min(3, NUM_CLASSES))
+        topk = torch.topk(probs, k=min(3, len(names)))
 
     # Xây dựng danh sách top 3
     top3_list = []
     for i in range(len(topk.indices)):
         idx = topk.indices[i].item()
         score = topk.values[i].item()
-        raw_label = CLASS_NAMES[idx]
+        raw_label = prefix + names[idx]
         info = get_disease_info(raw_label)
         top3_list.append({
             "name": f"{info['plant']} - {info['disease']}",
@@ -76,7 +91,7 @@ def predict_disease(image_bytes: bytes) -> Dict[str, Any]:
         })
 
     # Kết quả dự đoán cao nhất (Top 1)
-    best_raw = CLASS_NAMES[topk.indices[0].item()]
+    best_raw = prefix + names[topk.indices[0].item()]
     best_info = get_disease_info(best_raw)
     best_conf = round(topk.values[0].item(), 4)
 

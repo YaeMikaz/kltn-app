@@ -1,3 +1,11 @@
+---
+title: KLTN Backend
+emoji: 🌿
+sdk: gradio
+app_file: server.py
+python_version: "3.12"
+---
+
 # KLTN AI & IoT
 
 Backend FastAPI (`app/`) và app điện thoại Expo (`mobile-app/`).

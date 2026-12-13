@@ -105,6 +105,44 @@ DISEASE_KNOWLEDGE = {
         "severity": "Bình thường",
         "recommendation": "Cây cà chua phát triển xanh tốt, lá không có mầm bệnh. Duy trì tưới nhỏ giọt và cung cấp dinh dưỡng NPK cân đối.",
     },
+    # --- Cải bẹ xanh (mô hình riêng, nhãn có tiền tố CaiBeXanh___) ---
+    # Chưa có tài liệu RAG đã kiểm chứng và chưa có thuốc trong danh mục cho cải: không ghi tên thuốc.
+    "CaiBeXanh___healthy": {
+        "plant": "Cải bẹ xanh",
+        "disease": "Cây khỏe mạnh",
+        "severity": "Bình thường",
+        "recommendation": "Lá không thấy dấu hiệu bệnh. Giữ ẩm đất vừa phải, bón phân cân đối và kiểm tra mặt dưới lá định kỳ để phát hiện sâu sớm.",
+    },
+    "CaiBeXanh___alternaria": {
+        "plant": "Cải bẹ xanh",
+        "disease": "Đốm vòng (Alternaria)",
+        "severity": "Trung bình",
+        "recommendation": "Ngắt bỏ và tiêu hủy lá có đốm vòng, tránh tưới lên lá, trồng thưa cho thoáng và không để lá ướt qua đêm. Nếu lan nhanh, hỏi cán bộ khuyến nông địa phương.",
+    },
+    "CaiBeXanh___downy_mildew": {
+        "plant": "Cải bẹ xanh",
+        "disease": "Sương mai (Downy Mildew)",
+        "severity": "Nghiêm trọng",
+        "recommendation": "Bệnh phát triển mạnh khi ẩm và mát: ngắt bỏ lá bệnh, giảm tưới, trồng thưa và tăng thông thoáng. Nếu lan nhanh, hỏi cán bộ khuyến nông địa phương.",
+    },
+    "CaiBeXanh___pest_damage": {
+        "plant": "Cải bẹ xanh",
+        "disease": "Lá bị côn trùng ăn (lỗ, khuyết lá)",
+        "severity": "Trung bình",
+        "recommendation": "Kiểm tra cả hai mặt lá để tìm sâu, bọ nhảy; bắt tay khi còn ít, che lưới chắn côn trùng cho luống, nhổ bỏ cỏ quanh gốc. Ứng dụng chưa phân biệt được loại sâu hại.",
+    },
+    "CaiBeXanh___n_deficiency": {
+        "plant": "Cải bẹ xanh",
+        "disease": "Vàng lá nghi thiếu đạm",
+        "severity": "Nhẹ",
+        "recommendation": "Lá già vàng đều có thể do thiếu đạm: bón bổ sung phân đạm theo liều khuyến cáo trên bao bì, rồi theo dõi. Vàng lá cũng có thể do úng, thiếu nước hoặc virus nên cần xem thêm triệu chứng khác.",
+    },
+    "CaiBeXanh___k_deficiency": {
+        "plant": "Cải bẹ xanh",
+        "disease": "Cháy mép lá nghi thiếu kali",
+        "severity": "Nhẹ",
+        "recommendation": "Mép lá nâu khô có thể do thiếu kali hoặc đất quá mặn: bón bổ sung kali theo liều khuyến cáo, tưới đủ nước và rửa bớt muối đất nếu bón nhiều phân.",
+    },
 }
 
 def find_label(plant: Optional[str], disease: Optional[str]) -> Optional[str]:

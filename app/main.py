@@ -18,7 +18,7 @@ from app.schemas import (
 )
 from app.services import answer as answers
 from app.services import rag
-from app.services.classifier import predict_disease
+from app.services.classifier import CROPS, predict_disease
 from app.services.knowledge import find_label
 from app.services.prompt import build_system_prompt
 
@@ -37,7 +37,7 @@ app.add_middleware(
 
 
 @app.post("/image/classify", response_model=ClassifyResponse)
-async def classify_image(file: UploadFile = File(...)):
+async def classify_image(file: UploadFile = File(...), crop: str = "default"):
     """
     Nhận diện bệnh hại trên lá cây bằng mô hình EfficientNet-B0 CNN.
     """
@@ -52,7 +52,9 @@ async def classify_image(file: UploadFile = File(...)):
         if not image_bytes:
             raise HTTPException(status_code=400, detail="File ảnh rỗng")
 
-        result = predict_disease(image_bytes)
+        if crop not in CROPS:
+            raise HTTPException(status_code=400, detail=f"Loại cây không hỗ trợ: {crop}. Hỗ trợ: {sorted(CROPS)}")
+        result = predict_disease(image_bytes, crop=crop)
         return ClassifyResponse(**result)
     except HTTPException:
         raise
@@ -93,6 +95,8 @@ def chat(data: ChatRequest, db: Session = Depends(get_db)):
     if should_include:
         readings = (
             db.query(SensorReading)
+            # Bỏ mẫu độ ẩm 0 % (thiết bị tắt hoặc đầu dò để ngoài đất) để không kéo trung bình xuống
+            .filter(SensorReading.moisture > 0)
             .order_by(SensorReading.timestamp.desc())
             .limit(10)
             .all()

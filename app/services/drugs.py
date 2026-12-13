@@ -68,5 +68,7 @@ def suggest(label: str) -> List[str]:
     for name in names:
         # Tên có nhiều dạng thuốc thì ghi rõ dạng nào được đăng ký
         registered = [f for f in forms[name] if f]
-        result.append(f"{name} (chỉ dạng {', '.join(registered)})" if registered else name)
+        # Dithane: 600OS không đăng ký cho các bệnh này, không hiển thị (khóa dữ liệu giữ nguyên)
+        shown = name.replace(", 600OS", "")
+        result.append(f"{shown} (chỉ dạng {', '.join(registered)})" if registered else shown)
     return result

@@ -97,12 +97,16 @@ TÀI LIỆU THAM CHIẾU:
 Kết quả nhận dạng ảnh lá của mô hình: {disease}.
 """
     if averages:
+        if plant != "cải bẹ xanh":
+            prompt += f"""
+Lưu ý: số đo dưới đây lấy từ vị trí đặt cảm biến theo xác nhận của người dùng, có thể không phản ánh đúng đất của cây {plant}.
+"""
         prompt += f"""
 Số liệu đất trung bình của các lần đo gần nhất:
 - Độ dẫn điện EC: {averages['ec']:.2f} mS/cm
 - Độ ẩm đất: {averages['moisture']:.1f} %
 - Nhiệt độ đất: {averages['temperature']:.1f} °C
-- Nitơ ước tính từ EC: {averages['n_estimate']:.1f} mg/kg (chỉ là ước tính, không phải số đo trực tiếp)
+- Nitơ ước tính từ EC: {averages['n_estimate']:.1f} ppm (chỉ là ước tính, không phải số đo trực tiếp)
 """
     if disease and averages:
         prompt += """
