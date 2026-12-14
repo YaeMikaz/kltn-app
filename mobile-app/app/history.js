@@ -14,6 +14,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { getSensorHistory } from '../services/api';
 import { useTheme } from '../context/ThemeContext';
 import { Icon } from '../components/Icon';
+import { Sparkline } from '../components/Sparkline';
 
 let LineChart = null;
 if (Platform.OS !== 'web') {
@@ -70,6 +71,10 @@ function MetricChart({
 
       {hasValidData ? (
         <View style={styles.chartContainer}>
+          {!LineChart ? (
+            // react-native-chart-kit is not loaded on web; fall back to an SVG sparkline.
+            <Sparkline data={values} width={chartWidth} height={175} color={color} />
+          ) : (
           <LineChart
             data={{
               labels,
@@ -108,6 +113,7 @@ function MetricChart({
             bezier
             withShadow={false}
           />
+          )}
         </View>
       ) : (
         <View style={styles.emptyChart}>

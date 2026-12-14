@@ -38,6 +38,10 @@ export const askChatbot = async (question, includeSensors = true, plant = null, 
   return response.data;
 };
 
+// Chọn mô hình nhận diện theo loại cây. Không đặt biến => mô hình mặc định (cà chua, khoai tây, ớt chuông).
+// Đặt EXPO_PUBLIC_CROP=cai_be_xanh trong mobile-app/.env để dùng mô hình cải bẹ xanh.
+const CROP = process.env.EXPO_PUBLIC_CROP;
+
 export const classifyImage = async (image) => {
   const formData = new FormData();
 
@@ -57,6 +61,7 @@ export const classifyImage = async (image) => {
   }
 
   const response = await api.post('/image/classify', formData, {
+    params: CROP ? { crop: CROP } : undefined,
     timeout: 30000,
     headers: {
       'Content-Type': 'multipart/form-data',

@@ -23,8 +23,8 @@ function getMetricStatus(key, value, colors) {
   if (value == null) return { label: 'Chờ...', color: colors.textMuted, bg: colors.surfaceSecondary };
   switch (key) {
     case 'ec':
-      if (value < 0.5) return { label: 'Thấp', color: colors.warning, bg: colors.warningSoft };
-      if (value <= 2.5) return { label: 'Tối ưu', color: colors.success, bg: colors.successSoft };
+      if (value < 0.25) return { label: 'Thấp', color: colors.warning, bg: colors.warningSoft };
+      if (value <= 1.8) return { label: 'Tối ưu', color: colors.success, bg: colors.successSoft };
       return { label: 'Cao', color: colors.danger, bg: colors.dangerSoft };
     case 'moisture':
       if (value < 30) return { label: 'Cần tưới', color: colors.danger, bg: colors.dangerSoft };
@@ -35,8 +35,8 @@ function getMetricStatus(key, value, colors) {
       if (value <= 32) return { label: 'Tối ưu', color: colors.success, bg: colors.successSoft };
       return { label: 'Nóng', color: colors.danger, bg: colors.dangerSoft };
     case 'n_estimate':
-      if (value < 20) return { label: 'Thiếu', color: colors.warning, bg: colors.warningSoft };
-      if (value <= 80) return { label: 'Tối ưu', color: colors.success, bg: colors.successSoft };
+      if (value < 35) return { label: 'Thiếu', color: colors.warning, bg: colors.warningSoft };
+      if (value <= 252) return { label: 'Tối ưu', color: colors.success, bg: colors.successSoft };
       return { label: 'Thừa', color: colors.danger, bg: colors.dangerSoft };
     default:
       return { label: '--', color: colors.textMuted, bg: colors.surfaceSecondary };
@@ -252,13 +252,13 @@ export default function DashboardScreen() {
                 },
               ]}
             />
-            {/* Ideal reference zone: 0.5 to 2.5 mS/cm */}
+            {/* Ideal reference zone: 0.25 to 1.8 mS/cm */}
             <View style={[styles.rangeBarOptimal, { borderColor: colors.accent }]} />
           </View>
 
           <View style={styles.rangeFooter}>
             <Text style={[styles.rangeLabel, { color: colors.textMuted }]}>0.0</Text>
-            <Text style={[styles.rangeIdealText, { color: colors.accent }]}>Dải tối ưu: 0.5 – 2.5 mS/cm</Text>
+            <Text style={[styles.rangeIdealText, { color: colors.accent }]}>Dải tối ưu: 0.25 – 1.8 mS/cm</Text>
             <Text style={[styles.rangeLabel, { color: colors.textMuted }]}>3.2+</Text>
           </View>
         </View>
@@ -330,7 +330,7 @@ export default function DashboardScreen() {
             <View style={styles.nValueRow}>
               <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 4 }}>
                 <Text style={[styles.nNumber, { color: colors.text }]}>{fmt(data?.n_estimate, 0)}</Text>
-                <Text style={[styles.nUnit, { color: colors.textSecondary }]}>mg/kg đất</Text>
+                <Text style={[styles.nUnit, { color: colors.textSecondary }]}>ppm</Text>
               </View>
               {nHistory.length > 1 ? (
                 <Sparkline data={nHistory} width={80} height={24} color={n.color} />
@@ -595,8 +595,8 @@ const styles = StyleSheet.create({
   },
   rangeBarOptimal: {
     position: 'absolute',
-    left: '15.6%', // 0.5 / 3.2
-    width: '62.5%', // (2.5 - 0.5) / 3.2
+    left: '7.8%', // 0.25 / 3.2
+    width: '48.4%', // (1.8 - 0.25) / 3.2
     top: 0,
     bottom: 0,
     borderLeftWidth: 1.5,

@@ -80,7 +80,8 @@ class SuggestionTest(unittest.TestCase):
         from app.services.drugs import suggest
 
         for label, entry in TABLE.items():
-            registered = {t["ten_thuong_pham"] for t in entry["thuoc"]}
+            # Tên hiển thị bỏ ", 600OS" của Dithane (xem drugs.suggest)
+            registered = {t["ten_thuong_pham"].replace(", 600OS", "") for t in entry["thuoc"]}
             names = suggest(label)
             with self.subTest(label):
                 self.assertLessEqual(len(names), 4)

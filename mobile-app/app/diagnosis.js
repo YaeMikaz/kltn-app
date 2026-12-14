@@ -12,7 +12,7 @@ import * as ImagePicker from 'expo-image-picker';
 import * as Haptics from 'expo-haptics';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { classifyImage } from '../services/api';
+import { classifyImage, getLatestSensorData } from '../services/api';
 import { useTheme } from '../context/ThemeContext';
 import { Icon } from '../components/Icon';
 
@@ -46,6 +46,8 @@ export default function DiagnosisScreen() {
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const [useSensors, setUseSensors] = useState(false);
+  const [sensorTime, setSensorTime] = useState('');
 
   const chooseImage = async (source) => {
     setError('');
@@ -82,6 +84,13 @@ export default function DiagnosisScreen() {
     try {
       const res = await classifyImage(image);
       setResult(res);
+      // Cảm biến đặt ở vườn cải bẹ xanh: mặc định chỉ bật với cây này, người dùng tự đổi
+      setUseSensors((res.plant || '').trim().toLowerCase() === 'cải bẹ xanh');
+      getLatestSensorData()
+        .then((d) => setSensorTime(d?.timestamp
+          ? new Date(d.timestamp).toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })
+          : 'chưa có số đo'))
+        .catch(() => setSensorTime(''));
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
     } catch (err) {
       setError(getErrorMessage(err));
@@ -112,7 +121,7 @@ export default function DiagnosisScreen() {
         <Text style={[styles.kicker, { color: colors.accent }]}>THỊ GIÁC MÁY TÍNH & AI</Text>
         <Text style={[styles.title, { color: colors.text }]}>Chẩn đoán bệnh lá</Text>
         <Text style={[styles.subtitle, { color: colors.textSecondary }]}>
-          Mô hình EfficientNet-B0 CNN nhận diện 15 loại bệnh hại
+          Mô hình EfficientNet-B0 CNN nhận diện bệnh hại trên lá cây
         </Text>
       </View>
 
@@ -320,6 +329,36 @@ export default function DiagnosisScreen() {
               </Text>
             </View>
 
+            {/* Người dùng xác nhận có đưa số đo cảm biến vào câu hỏi hay không */}
+            <TouchableOpacity
+              style={styles.sensorRow}
+              onPress={() => setUseSensors((v) => !v)}
+              activeOpacity={0.7}
+              accessibilityRole="checkbox"
+              accessibilityState={{ checked: useSensors }}
+            >
+              <View
+                style={[
+                  styles.checkbox,
+                  {
+                    borderColor: useSensors ? colors.primary : colors.border,
+                    backgroundColor: useSensors ? colors.primary : 'transparent',
+                  },
+                ]}
+              >
+                {useSensors && <Icon name="checkmark" size={14} color="#fff" />}
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.sensorLabel, { color: colors.text }]}>
+                  Dùng số liệu đất từ cảm biến
+                </Text>
+                <Text style={[styles.sensorHint, { color: colors.textMuted }]}>
+                  {sensorTime ? `Số đo gần nhất: ${sensorTime}. ` : ''}
+                  Chỉ tích khi cảm biến đang đặt ở chỗ cây này.
+                </Text>
+              </View>
+            </TouchableOpacity>
+
             {/* Direct Synergistic Action: Ask AI about this result */}
             <TouchableOpacity
               style={[styles.askAiBtn, { borderColor: colors.border, backgroundColor: colors.surface }]}
@@ -329,7 +368,7 @@ export default function DiagnosisScreen() {
                   pathname: '/chatbot',
                   params: {
                     initialQuestion: prompt,
-                    includeSensors: 'true',
+                    includeSensors: useSensors ? 'true' : 'false',
                     plant: result.plant,
                     disease: result.disease,
                     contextTs: String(Date.now()),
@@ -599,6 +638,29 @@ const styles = StyleSheet.create({
     fontSize: 13,
     lineHeight: 20,
     fontWeight: '500',
+  },
+  sensorRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    paddingVertical: 8,
+    marginTop: 8,
+  },
+  checkbox: {
+    width: 22,
+    height: 22,
+    borderRadius: 6,
+    borderWidth: 2,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  sensorLabel: {
+    fontSize: 13,
+    fontWeight: '700',
+  },
+  sensorHint: {
+    fontSize: 11,
+    marginTop: 1,
   },
   askAiBtn: {
     flexDirection: 'row',
